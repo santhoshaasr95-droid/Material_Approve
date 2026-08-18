@@ -1,19 +1,12 @@
 using { Materialcreation as my } from '../db/schema.cds';
 
 @path: '/service/materialcreation'
-// @requires: 'authenticated-user'
+// @requires: 'any'
 service materialcreationSrv {
 @odata.draft.enabled
     entity Materials as projection on my.Materials;
 
-    entity MaterialRequests as projection on my.MaterialRequests
-    // actions {
-
-    //     action approve() returns String;
-
-    //     action reject() returns String;
-
-    // };
+    entity MaterialRequests as projection on my.MaterialRequests;
     action createMaterial(
         prompt : String
     ) returns String;

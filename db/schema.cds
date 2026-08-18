@@ -55,5 +55,6 @@ entity MaterialRequests {
     requestedOn      : DateTime;
     status           : String(20);   // Pending, Approved, Rejected
     approverEmail    : String(100);
+    approvalToken      : String(64);
 }
 

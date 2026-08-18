@@ -166,6 +166,7 @@ annotate service.Materials with @(
          {
             $Type : 'UI.DataField',
             Value : deleteindicator,
+            @UI.Importance : #High,
         },
     ]
 );

@@ -1,0 +1,101 @@
+_schema-version: 3.3.0
+ID: Materialcreation
+version: 1.0.0
+description: "A simple CAP project."
+
+parameters:
+  enable-parallel-deployments: true
+
+build-parameters:
+  before-all:
+    - builder: custom
+      commands:
+        - npm ci
+        - npx cds build --production
+
+modules:
+
+  # CAP Backend
+  - name: Materialcreation-srv
+    type: nodejs
+    path: gen/srv
+    parameters:
+      instances: 1
+      buildpack: nodejs_buildpack
+    build-parameters:
+      builder: npm-ci
+    provides:
+      - name: srv-api
+        properties:
+          srv-url: ${default-url}
+    requires:
+      - name: Materialcreation-auth
+      - name: Materialcreation-db
+
+  # HANA DB Deployer
+  - name: Materialcreation-db-deployer
+    type: hdb
+    path: gen/db
+    parameters:
+      buildpack: nodejs_buildpack
+    requires:
+      - name: Materialcreation-db
+
+  # Fiori/UI5 Application
+  - name: project1
+    type: html5
+    path: app/project1
+    build-parameters:
+      builder: custom
+      commands:
+        - npm ci
+        - npm run build:cf
+      build-result: dist
+      supported-platforms: []
+
+  # HTML5 Application Content
+  - name: Materialcreation-app-content
+    type: com.sap.application.content
+    path: .
+    requires:
+      - name: Materialcreation-html5-repo
+        parameters:
+          content-target: true
+    build-parameters:
+      build-result: resources
+      requires:
+        - name: project1
+          artifacts:
+            - project1.zip
+          target-path: resources/
+
+resources:
+
+  # XSUAA
+  - name: Materialcreation-auth
+    type: org.cloudfoundry.managed-service
+    parameters:
+      service: xsuaa
+      service-plan: application
+      path: ./xs-security.json
+      config:
+        xsappname: Materialcreation-${org}-${space}
+        tenant-mode: dedicated
+        oauth2-configuration:
+          credential-types:
+            - "binding-secret"
+            - "x509"
+
+  # HANA HDI
+  - name: Materialcreation-db
+    type: com.sap.xs.hdi-container
+    parameters:
+      service: hana
+      service-plan: hdi-shared
+
+  # HTML5 Application Repository
+  - name: Materialcreation-html5-repo
+    type: org.cloudfoundry.managed-service
+    parameters:
+      service: html5-apps-repo
+      service-plan: app-host

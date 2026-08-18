@@ -1,0 +1,932 @@
+#2026 08 09 17:33:51.764#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7582#
+[PollStageAppStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:21:37.625185] Cell 77283d80-dfa7-40ba-ba4e-265aef112085 creating container for instance 37e2e8fa-47db-45c4-72f7-2817 (STDOUT, CELL)#
+#2026 08 09 17:33:51.764#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7582#
+[PollStageAppStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:21:38.402554] Security group rules were updated (STDOUT, CELL)#
+#2026 08 09 17:33:51.764#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7582#
+[PollStageAppStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:21:38.513213] Cell 77283d80-dfa7-40ba-ba4e-265aef112085 successfully created container for instance 37e2e8fa-47db-45c4-72f7-2817 (STDOUT, CELL)#
+#2026 08 09 17:33:51.764#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7582#
+[PollStageAppStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:21:39.891908] Downloading droplet... (STDOUT, CELL)#
+#2026 08 09 17:33:51.764#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7582#
+[PollStageAppStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:21:41.224943] Downloaded droplet (STDOUT, CELL)#
+#2026 08 09 17:33:51.764#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7582#
+[PollStageAppStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:21:41.225083] Starting health monitoring of container (STDOUT, CELL)#
+#2026 08 09 17:33:51.764#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7582#
+[PollStageAppStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:21:41.373299] Invoking pre-start scripts. (STDOUT, APP/PROC/WEB)#
+#2026 08 09 17:33:51.764#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7582#
+[PollStageAppStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:21:41.646016] Invoking start command. (STDOUT, APP/PROC/WEB)#
+#2026 08 09 17:33:51.764#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7582#
+[PollStageAppStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:21:42.161819] > start (STDOUT, APP/PROC/WEB)#
+#2026 08 09 17:33:51.764#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7582#
+[PollStageAppStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:21:42.161852] > node node_modules/@sap/hdi-deploy/deploy.js --use-hdb --parameter com.sap.hana.di.table/try_fast_table_migration=true (STDOUT, APP/PROC/WEB)#
+#2026 08 09 17:33:51.764#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7582#
+[PollStageAppStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:21:42.323195] VCAP_SERVICES: (STDOUT, APP/PROC/WEB)#
+#2026 08 09 17:33:51.764#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7582#
+[PollStageAppStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:21:42.323822] { (STDOUT, APP/PROC/WEB)#
+#2026 08 09 17:33:51.764#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7582#
+[PollStageAppStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:21:42.323839] "hana": [ (STDOUT, APP/PROC/WEB)#
+#2026 08 09 17:33:51.764#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7582#
+[PollStageAppStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:21:42.323842] { (STDOUT, APP/PROC/WEB)#
+#2026 08 09 17:33:51.764#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7582#
+[PollStageAppStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:21:42.323846] "name": "Materialcreation-db", (STDOUT, APP/PROC/WEB)#
+#2026 08 09 17:33:51.764#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7582#
+[PollStageAppStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:21:42.323849] "label": "hana", (STDOUT, APP/PROC/WEB)#
+#2026 08 09 17:33:51.764#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7582#
+[PollStageAppStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:21:42.323854] "plan": "hdi-shared", (STDOUT, APP/PROC/WEB)#
+#2026 08 09 17:33:51.764#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7582#
+[PollStageAppStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:21:42.323856] "credentials": { (STDOUT, APP/PROC/WEB)#
+#2026 08 09 17:33:51.764#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7582#
+[PollStageAppStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:21:42.323859] "schema": "28E151813CC846189A640EC7D75B2833", (STDOUT, APP/PROC/WEB)#
+#2026 08 09 17:33:51.764#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7582#
+[PollStageAppStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:21:42.323862] "database_id": "3e39b736-b06b-4373-aa83-36530c12e745", (STDOUT, APP/PROC/WEB)#
+#2026 08 09 17:33:51.764#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7582#
+[PollStageAppStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:21:42.323865] "user": "28E151813CC846189A640EC7D75B2833_CHERR3589U2O4K1UNPP05PN8I_RT", (STDOUT, APP/PROC/WEB)#
+#2026 08 09 17:33:51.764#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7582#
+[PollStageAppStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:21:42.323868] "hdi_user": "28E151813CC846189A640EC7D75B2833_CHERR3589U2O4K1UNPP05PN8I_DT" (STDOUT, APP/PROC/WEB)#
+#2026 08 09 17:33:51.764#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7582#
+[PollStageAppStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:21:42.323876] }, (STDOUT, APP/PROC/WEB)#
+#2026 08 09 17:33:51.764#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7582#
+[PollStageAppStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:21:42.323878] "tags": [ (STDOUT, APP/PROC/WEB)#
+#2026 08 09 17:33:51.764#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7582#
+[PollStageAppStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:21:42.323883] "hana", (STDOUT, APP/PROC/WEB)#
+#2026 08 09 17:33:51.764#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7582#
+[PollStageAppStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:21:42.323886] "database", (STDOUT, APP/PROC/WEB)#
+#2026 08 09 17:33:51.764#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7582#
+[PollStageAppStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:21:42.323888] "relational" (STDOUT, APP/PROC/WEB)#
+#2026 08 09 17:33:51.764#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7582#
+[PollStageAppStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:21:42.323894] ] (STDOUT, APP/PROC/WEB)#
+#2026 08 09 17:33:51.764#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7582#
+[PollStageAppStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:21:42.323897] } (STDOUT, APP/PROC/WEB)#
+#2026 08 09 17:33:51.764#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7582#
+[PollStageAppStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:21:42.323899] ] (STDOUT, APP/PROC/WEB)#
+#2026 08 09 17:33:51.764#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7582#
+[PollStageAppStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:21:42.323904] } (STDOUT, APP/PROC/WEB)#
+#2026 08 09 17:33:51.764#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7582#
+[PollStageAppStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:21:46.630422] @sap/hdi-deploy, version 5.7.0 (mode default), server version unknown (0.0.0.0), cloud version , node version 24.15.0, HDI version -1, container API version -1 (STDOUT, APP/PROC/WEB)#
+#2026 08 09 17:33:51.764#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7582#
+[PollStageAppStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:21:46.630448] Deployment started at 2026-08-09 17:21:46 (STDOUT, APP/PROC/WEB)#
+#2026 08 09 17:33:51.764#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7582#
+[PollStageAppStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:21:46.630678] Using hdb@2.29.5 for connection (STDOUT, APP/PROC/WEB)#
+#2026 08 09 17:33:51.764#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7582#
+[PollStageAppStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:21:46.630694] Detection of server version failed; root cause: HANA Database instance is stopped (STDOUT, APP/PROC/WEB)#
+#2026 08 09 17:33:51.764#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7582#
+[PollStageAppStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:21:46.630850] Detection of cloud version failed; root cause: HANA Database instance is stopped (STDOUT, APP/PROC/WEB)#
+#2026 08 09 17:33:51.764#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7582#
+[PollStageAppStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:21:46.631147] Detection of container API version failed; root cause: HANA Database instance is stopped (STDOUT, APP/PROC/WEB)#
+#2026 08 09 17:33:51.764#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7582#
+[PollStageAppStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:21:46.631191] Detection of HDI version failed; root cause: HANA Database instance is stopped (STDOUT, APP/PROC/WEB)#
+#2026 08 09 17:33:51.764#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7582#
+[PollStageAppStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:21:46.631634] Deployment ended at 2026-08-09 17:21:46 (STDOUT, APP/PROC/WEB)#
+#2026 08 09 17:33:51.764#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7582#
+[PollStageAppStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:21:46.631819] Error: Option parameter is not supported by the server; based on detected server version unknown (STDERR, APP/PROC/WEB)#
+#2026 08 09 17:33:51.764#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7582#
+[PollStageAppStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:21:46.631978] (4s 426ms) (STDOUT, APP/PROC/WEB)#
+#2026 08 09 17:33:51.764#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7582#
+[PollStageAppStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:21:46.646686] npm notice (STDERR, APP/PROC/WEB)#
+#2026 08 09 17:33:51.764#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7582#
+[PollStageAppStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:21:46.646730] npm notice New major version of npm available! 11.12.1 -> 12.0.2 (STDERR, APP/PROC/WEB)#
+#2026 08 09 17:33:51.764#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7582#
+[PollStageAppStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:21:46.646739] npm notice Changelog: https://github.com/npm/cli/releases/tag/v12.0.2 (STDERR, APP/PROC/WEB)#
+#2026 08 09 17:33:51.764#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7582#
+[PollStageAppStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:21:46.646742] npm notice To update run: npm install -g npm@12.0.2 (STDERR, APP/PROC/WEB)#
+#2026 08 09 17:33:51.764#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7582#
+[PollStageAppStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:21:46.646745] npm notice (STDERR, APP/PROC/WEB)#
+#2026 08 09 17:33:51.764#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7582#
+[PollStageAppStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:21:46.715767] Exit status 1 (STDOUT, APP/PROC/WEB)#
+#2026 08 09 17:33:51.764#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7582#
+[PollStageAppStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:21:52.299937] Cell 77283d80-dfa7-40ba-ba4e-265aef112085 stopping instance 37e2e8fa-47db-45c4-72f7-2817 (STDOUT, CELL)#
+#2026 08 09 17:33:51.764#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7582#
+[PollStageAppStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:21:52.299979] Cell 77283d80-dfa7-40ba-ba4e-265aef112085 destroying container for instance 37e2e8fa-47db-45c4-72f7-2817 (STDOUT, CELL)#
+#2026 08 09 17:33:51.764#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7582#
+[PollStageAppStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:21:52.318308] Process has crashed with type: "web" (STDOUT, API)#
+#2026 08 09 17:33:51.764#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7582#
+[PollStageAppStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:21:52.338452] App instance exited with guid 2290d370-ad79-4930-a70e-0c158a43e92e payload: {"instance"=>"37e2e8fa-47db-45c4-72f7-2817", "index"=>0, "cell_id"=>"77283d80-dfa7-40ba-ba4e-265aef112085", "reason"=>"CRASHED", "exit_description"=>"APP/PROC/WEB: Exited with status 1", "crash_count"=>8, "crash_timestamp"=>1786296112296949317, "version"=>"17689abc-df07-4ea4-aac7-84261b294d5c"} (STDOUT, API)#
+#2026 08 09 17:33:51.764#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7582#
+[PollStageAppStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:21:52.481958] Exit status 137 (STDOUT, PROXY)#
+#2026 08 09 17:33:51.764#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7582#
+[PollStageAppStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:21:55.042096] Cell 77283d80-dfa7-40ba-ba4e-265aef112085 successfully destroyed container for instance 37e2e8fa-47db-45c4-72f7-2817 (STDOUT, CELL)#
+#2026 08 09 17:33:51.764#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7582#
+[PollStageAppStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:33:22.556599] Updated app with guid 2290d370-ad79-4930-a70e-0c158a43e92e ({"lifecycle"=>{"data"=>{"buildpacks"=>["nodejs_buildpack"]}, "type"=>"buildpack"}}) (STDOUT, API)#
+#2026 08 09 17:33:51.764#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7582#
+[PollStageAppStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:33:22.651211] Updating process: "web" (STDOUT, API)#
+#2026 08 09 17:33:51.764#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7582#
+[PollStageAppStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:33:31.763657] Uploading app package for app with guid 2290d370-ad79-4930-a70e-0c158a43e92e (STDOUT, API)#
+#2026 08 09 17:33:51.764#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7582#
+[PollStageAppStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:33:31.962975] Updated app with guid 2290d370-ad79-4930-a70e-0c158a43e92e ({"environment_variables"=>"[PRIVATE DATA HIDDEN]"}) (STDOUT, API)#
+#2026 08 09 17:33:51.764#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7582#
+[PollStageAppStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:33:42.043769] Stopping app with guid 2290d370-ad79-4930-a70e-0c158a43e92e (STDOUT, API)#
+#2026 08 09 17:33:51.764#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7582#
+[PollStageAppStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:33:42.258024] Creating build for app with guid 2290d370-ad79-4930-a70e-0c158a43e92e (STDOUT, API)#
+#2026 08 09 17:33:51.764#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7582#
+[PollStageAppStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:33:42.679798] Downloading nodejs_buildpack... (STDOUT, STG)#
+#2026 08 09 17:33:51.764#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7582#
+[PollStageAppStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:33:42.712740] Downloaded nodejs_buildpack (STDOUT, STG)#
+#2026 08 09 17:33:51.764#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7582#
+[PollStageAppStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:33:42.712823] Cell 77283d80-dfa7-40ba-ba4e-265aef112085 creating container for instance 2b23d9aa-4431-4a41-a6a9-0e609fdef54f (STDOUT, STG)#
+#2026 08 09 17:33:51.764#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7582#
+[PollStageAppStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:33:43.515054] Security group rules were updated (STDOUT, STG)#
+#2026 08 09 17:33:51.764#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7582#
+[PollStageAppStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:33:43.604161] Cell 77283d80-dfa7-40ba-ba4e-265aef112085 successfully created container for instance 2b23d9aa-4431-4a41-a6a9-0e609fdef54f (STDOUT, STG)#
+#2026 08 09 17:33:51.764#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7582#
+[PollStageAppStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:33:45.142428] Downloading app package... (STDOUT, STG)#
+#2026 08 09 17:33:51.764#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7582#
+[PollStageAppStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:33:45.142453] Downloading build artifacts cache... (STDOUT, STG)#
+#2026 08 09 17:33:51.764#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7582#
+[PollStageAppStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:33:45.217563] Downloaded build artifacts cache (218B) (STDOUT, STG)#
+#2026 08 09 17:33:51.764#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7582#
+[PollStageAppStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:33:45.561453] Downloaded app package (2.3M) (STDOUT, STG)#
+#2026 08 09 17:33:51.764#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7582#
+[PollStageAppStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:33:45.691417] -----> Nodejs Buildpack version 1.9.2 (STDOUT, STG)#
+#2026 08 09 17:33:51.764#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7582#
+[PollStageAppStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:33:45.852412] -----> Bootstrapping python (STDOUT, STG)#
+#2026 08 09 17:33:51.764#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7582#
+[PollStageAppStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:33:45.852536] -----> Installing python 3.13.13 (STDOUT, STG)#
+#2026 08 09 17:33:51.764#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7582#
+[PollStageAppStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:33:45.852694] Copy [/tmp/buildpacks/17bd89c67d092631/dependencies/268a5e3743d51a14b86ea9da64439307/python_3.13.13_linux_x64_cflinuxfs4_8311abbf.tgz] (STDOUT, STG)#
+#2026 08 09 17:33:51.764#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7582#
+[PollStageAppStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:33:50.355914] -----> Installing binaries (STDOUT, STG)#
+#2026 08 09 17:33:51.764#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7582#
+[PollStageAppStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:33:50.356124] engines.node (package.json): >=18 (STDOUT, STG)#
+#2026 08 09 17:33:51.764#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7582#
+[PollStageAppStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:33:50.356138] engines.npm (package.json): unspecified (use default) (STDOUT, STG)#
+#2026 08 09 17:33:51.764#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7582#
+[PollStageAppStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:33:50.356784] [31;1m**WARNING**[0m Dangerous semver range (>) in engines.node. See: http://docs.cloudfoundry.org/buildpacks/node/node-tips.html (STDOUT, STG)#
+#2026 08 09 17:33:51.764#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7582#
+[PollStageAppStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:33:50.357052] -----> Installing node 24.15.0 (STDOUT, STG)#
+#2026 08 09 17:33:51.764#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7582#
+[PollStageAppStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:33:50.357321] Copy [/tmp/buildpacks/17bd89c67d092631/dependencies/6441e97e6386f47ec4c16cfdf8db0a17/node_24.15.0_linux_x64_cflinuxfs4_1a62d98b.tgz] (STDOUT, STG)#
+#2026 08 09 17:34:01.824#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7583#
+[PollStageAppStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:33:52.993126] Using default npm version: 11.12.1 (STDOUT, STG)#
+#2026 08 09 17:34:01.824#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7583#
+[PollStageAppStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:33:52.993153] -----> Installing yarn 1.22.22 (STDOUT, STG)#
+#2026 08 09 17:34:01.824#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7583#
+[PollStageAppStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:33:52.993272] Copy [/tmp/buildpacks/17bd89c67d092631/dependencies/e4fe26756e9984a665478d350474fa2e/yarn_1.22.22_linux_noarch_any-stack_b6132b86.tgz] (STDOUT, STG)#
+#2026 08 09 17:34:01.824#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7583#
+[PollStageAppStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:33:53.406241] Installed yarn 1.22.22 (STDOUT, STG)#
+#2026 08 09 17:34:01.824#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7583#
+[PollStageAppStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:33:53.406290] -----> Creating runtime environment (STDOUT, STG)#
+#2026 08 09 17:34:01.824#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7583#
+[PollStageAppStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:33:53.407936] NODE_ENV=production (STDOUT, STG)#
+#2026 08 09 17:34:01.824#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7583#
+[PollStageAppStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:33:53.407971] NODE_HOME=/tmp/contents2692863148/deps/0/node (STDOUT, STG)#
+#2026 08 09 17:34:01.824#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7583#
+[PollStageAppStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:33:53.407973] NODE_MODULES_CACHE=true (STDOUT, STG)#
+#2026 08 09 17:34:01.824#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7583#
+[PollStageAppStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:33:53.407975] NODE_VERBOSE=false (STDOUT, STG)#
+#2026 08 09 17:34:01.824#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7583#
+[PollStageAppStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:33:53.407978] NPM_CONFIG_LOGLEVEL=error (STDOUT, STG)#
+#2026 08 09 17:34:01.824#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7583#
+[PollStageAppStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:33:53.407983] NPM_CONFIG_PRODUCTION=true (STDOUT, STG)#
+#2026 08 09 17:34:01.824#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7583#
+[PollStageAppStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:33:53.407993] -----> Building dependencies (STDOUT, STG)#
+#2026 08 09 17:34:01.824#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7583#
+[PollStageAppStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:33:53.407995] Prebuild detected (node_modules already exists) (STDOUT, STG)#
+#2026 08 09 17:34:01.824#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7583#
+[PollStageAppStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:33:53.408102] Rebuilding any native modules (STDOUT, STG)#
+#2026 08 09 17:34:01.824#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7583#
+[PollStageAppStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:33:53.927291] rebuilt dependencies successfully (STDOUT, STG)#
+#2026 08 09 17:34:01.824#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7583#
+[PollStageAppStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:33:53.988569] Installing any new modules (package.json + package-lock.json) (STDOUT, STG)#
+#2026 08 09 17:34:01.824#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7583#
+[PollStageAppStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:33:54.437162] up to date in 370ms (STDOUT, STG)#
+#2026 08 09 17:34:01.824#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7583#
+[PollStageAppStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:33:54.437813] 4 packages are looking for funding (STDOUT, STG)#
+#2026 08 09 17:34:01.824#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7583#
+[PollStageAppStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:33:54.437995] run `npm fund` for details (STDOUT, STG)#
+#2026 08 09 17:34:01.824#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7583#
+[PollStageAppStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:33:55.142757] Contrast Security no credentials found. Will not write environment files. (STDOUT, STG)#
+#2026 08 09 17:34:11.831#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7595#
+[PollStageAppStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:34:04.721032] Exit status 0 (STDOUT, STG)#
+#2026 08 09 17:34:11.831#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7595#
+[PollStageAppStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:34:04.721074] Uploading droplet, build artifacts cache... (STDOUT, STG)#
+#2026 08 09 17:34:11.831#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7595#
+[PollStageAppStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:34:04.721131] Uploading droplet... (STDOUT, STG)#
+#2026 08 09 17:34:11.831#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7595#
+[PollStageAppStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:34:04.721437] Uploading build artifacts cache... (STDOUT, STG)#
+#2026 08 09 17:34:11.831#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7595#
+[PollStageAppStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:34:04.750677] Uploaded build artifacts cache (222B) (STDOUT, STG)#
+#2026 08 09 17:34:11.831#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7595#
+[PollStageAppStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:34:05.451091] Creating droplet for app with guid 2290d370-ad79-4930-a70e-0c158a43e92e (STDOUT, API)#
+#2026 08 09 17:34:11.831#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7595#
+[PollStageAppStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:34:10.518533] Uploaded droplet (58.6M) (STDOUT, STG)#
+#2026 08 09 17:34:11.831#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7595#
+[PollStageAppStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:34:10.539499] Uploading complete (STDOUT, STG)#
+#2026 08 09 17:34:21.836#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7603#
+[PollStageAppStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:34:11.884223] Cell 77283d80-dfa7-40ba-ba4e-265aef112085 stopping instance 2b23d9aa-4431-4a41-a6a9-0e609fdef54f (STDOUT, STG)#
+#2026 08 09 17:34:21.836#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7603#
+[PollStageAppStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:34:11.884261] Cell 77283d80-dfa7-40ba-ba4e-265aef112085 destroying container for instance 2b23d9aa-4431-4a41-a6a9-0e609fdef54f (STDOUT, STG)#
+#2026 08 09 17:34:21.836#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7603#
+[PollStageAppStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:34:11.923779] Staging complete for build 2b23d9aa-4431-4a41-a6a9-0e609fdef54f (STDOUT, API)#
+#2026 08 09 17:34:21.836#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7603#
+[PollStageAppStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:34:14.532921] Cell 77283d80-dfa7-40ba-ba4e-265aef112085 successfully destroyed container for instance 2b23d9aa-4431-4a41-a6a9-0e609fdef54f (STDOUT, STG)#
+#2026 08 09 17:34:31.877#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7611#
+[PollExecuteTaskStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:21:37.625185] Cell 77283d80-dfa7-40ba-ba4e-265aef112085 creating container for instance 37e2e8fa-47db-45c4-72f7-2817 (STDOUT, CELL)#
+#2026 08 09 17:34:31.877#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7611#
+[PollExecuteTaskStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:21:38.402554] Security group rules were updated (STDOUT, CELL)#
+#2026 08 09 17:34:31.877#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7611#
+[PollExecuteTaskStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:21:38.513213] Cell 77283d80-dfa7-40ba-ba4e-265aef112085 successfully created container for instance 37e2e8fa-47db-45c4-72f7-2817 (STDOUT, CELL)#
+#2026 08 09 17:34:31.877#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7611#
+[PollExecuteTaskStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:21:39.891908] Downloading droplet... (STDOUT, CELL)#
+#2026 08 09 17:34:31.877#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7611#
+[PollExecuteTaskStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:21:41.224943] Downloaded droplet (STDOUT, CELL)#
+#2026 08 09 17:34:31.877#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7611#
+[PollExecuteTaskStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:21:41.225083] Starting health monitoring of container (STDOUT, CELL)#
+#2026 08 09 17:34:31.877#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7611#
+[PollExecuteTaskStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:21:41.373299] Invoking pre-start scripts. (STDOUT, APP/PROC/WEB)#
+#2026 08 09 17:34:31.877#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7611#
+[PollExecuteTaskStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:21:41.646016] Invoking start command. (STDOUT, APP/PROC/WEB)#
+#2026 08 09 17:34:31.877#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7611#
+[PollExecuteTaskStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:21:42.161819] > start (STDOUT, APP/PROC/WEB)#
+#2026 08 09 17:34:31.877#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7611#
+[PollExecuteTaskStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:21:42.161852] > node node_modules/@sap/hdi-deploy/deploy.js --use-hdb --parameter com.sap.hana.di.table/try_fast_table_migration=true (STDOUT, APP/PROC/WEB)#
+#2026 08 09 17:34:31.877#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7611#
+[PollExecuteTaskStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:21:42.323195] VCAP_SERVICES: (STDOUT, APP/PROC/WEB)#
+#2026 08 09 17:34:31.877#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7611#
+[PollExecuteTaskStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:21:42.323822] { (STDOUT, APP/PROC/WEB)#
+#2026 08 09 17:34:31.877#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7611#
+[PollExecuteTaskStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:21:42.323839] "hana": [ (STDOUT, APP/PROC/WEB)#
+#2026 08 09 17:34:31.877#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7611#
+[PollExecuteTaskStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:21:42.323842] { (STDOUT, APP/PROC/WEB)#
+#2026 08 09 17:34:31.877#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7611#
+[PollExecuteTaskStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:21:42.323846] "name": "Materialcreation-db", (STDOUT, APP/PROC/WEB)#
+#2026 08 09 17:34:31.877#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7611#
+[PollExecuteTaskStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:21:42.323849] "label": "hana", (STDOUT, APP/PROC/WEB)#
+#2026 08 09 17:34:31.877#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7611#
+[PollExecuteTaskStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:21:42.323854] "plan": "hdi-shared", (STDOUT, APP/PROC/WEB)#
+#2026 08 09 17:34:31.877#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7611#
+[PollExecuteTaskStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:21:42.323856] "credentials": { (STDOUT, APP/PROC/WEB)#
+#2026 08 09 17:34:31.877#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7611#
+[PollExecuteTaskStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:21:42.323859] "schema": "28E151813CC846189A640EC7D75B2833", (STDOUT, APP/PROC/WEB)#
+#2026 08 09 17:34:31.877#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7611#
+[PollExecuteTaskStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:21:42.323862] "database_id": "3e39b736-b06b-4373-aa83-36530c12e745", (STDOUT, APP/PROC/WEB)#
+#2026 08 09 17:34:31.877#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7611#
+[PollExecuteTaskStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:21:42.323865] "user": "28E151813CC846189A640EC7D75B2833_CHERR3589U2O4K1UNPP05PN8I_RT", (STDOUT, APP/PROC/WEB)#
+#2026 08 09 17:34:31.877#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7611#
+[PollExecuteTaskStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:21:42.323868] "hdi_user": "28E151813CC846189A640EC7D75B2833_CHERR3589U2O4K1UNPP05PN8I_DT" (STDOUT, APP/PROC/WEB)#
+#2026 08 09 17:34:31.877#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7611#
+[PollExecuteTaskStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:21:42.323876] }, (STDOUT, APP/PROC/WEB)#
+#2026 08 09 17:34:31.877#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7611#
+[PollExecuteTaskStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:21:42.323878] "tags": [ (STDOUT, APP/PROC/WEB)#
+#2026 08 09 17:34:31.877#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7611#
+[PollExecuteTaskStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:21:42.323883] "hana", (STDOUT, APP/PROC/WEB)#
+#2026 08 09 17:34:31.877#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7611#
+[PollExecuteTaskStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:21:42.323886] "database", (STDOUT, APP/PROC/WEB)#
+#2026 08 09 17:34:31.877#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7611#
+[PollExecuteTaskStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:21:42.323888] "relational" (STDOUT, APP/PROC/WEB)#
+#2026 08 09 17:34:31.877#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7611#
+[PollExecuteTaskStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:21:42.323894] ] (STDOUT, APP/PROC/WEB)#
+#2026 08 09 17:34:31.877#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7611#
+[PollExecuteTaskStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:21:42.323897] } (STDOUT, APP/PROC/WEB)#
+#2026 08 09 17:34:31.877#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7611#
+[PollExecuteTaskStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:21:42.323899] ] (STDOUT, APP/PROC/WEB)#
+#2026 08 09 17:34:31.877#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7611#
+[PollExecuteTaskStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:21:42.323904] } (STDOUT, APP/PROC/WEB)#
+#2026 08 09 17:34:31.877#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7611#
+[PollExecuteTaskStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:21:46.630422] @sap/hdi-deploy, version 5.7.0 (mode default), server version unknown (0.0.0.0), cloud version , node version 24.15.0, HDI version -1, container API version -1 (STDOUT, APP/PROC/WEB)#
+#2026 08 09 17:34:31.877#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7611#
+[PollExecuteTaskStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:21:46.630448] Deployment started at 2026-08-09 17:21:46 (STDOUT, APP/PROC/WEB)#
+#2026 08 09 17:34:31.877#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7611#
+[PollExecuteTaskStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:21:46.630678] Using hdb@2.29.5 for connection (STDOUT, APP/PROC/WEB)#
+#2026 08 09 17:34:31.877#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7611#
+[PollExecuteTaskStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:21:46.630694] Detection of server version failed; root cause: HANA Database instance is stopped (STDOUT, APP/PROC/WEB)#
+#2026 08 09 17:34:31.877#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7611#
+[PollExecuteTaskStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:21:46.630850] Detection of cloud version failed; root cause: HANA Database instance is stopped (STDOUT, APP/PROC/WEB)#
+#2026 08 09 17:34:31.877#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7611#
+[PollExecuteTaskStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:21:46.631147] Detection of container API version failed; root cause: HANA Database instance is stopped (STDOUT, APP/PROC/WEB)#
+#2026 08 09 17:34:31.877#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7611#
+[PollExecuteTaskStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:21:46.631191] Detection of HDI version failed; root cause: HANA Database instance is stopped (STDOUT, APP/PROC/WEB)#
+#2026 08 09 17:34:31.877#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7611#
+[PollExecuteTaskStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:21:46.631634] Deployment ended at 2026-08-09 17:21:46 (STDOUT, APP/PROC/WEB)#
+#2026 08 09 17:34:31.877#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7611#
+[PollExecuteTaskStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:21:46.631819] Error: Option parameter is not supported by the server; based on detected server version unknown (STDERR, APP/PROC/WEB)#
+#2026 08 09 17:34:31.877#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7611#
+[PollExecuteTaskStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:21:46.631978] (4s 426ms) (STDOUT, APP/PROC/WEB)#
+#2026 08 09 17:34:31.877#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7611#
+[PollExecuteTaskStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:21:46.646686] npm notice (STDERR, APP/PROC/WEB)#
+#2026 08 09 17:34:31.877#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7611#
+[PollExecuteTaskStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:21:46.646730] npm notice New major version of npm available! 11.12.1 -> 12.0.2 (STDERR, APP/PROC/WEB)#
+#2026 08 09 17:34:31.877#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7611#
+[PollExecuteTaskStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:21:46.646739] npm notice Changelog: https://github.com/npm/cli/releases/tag/v12.0.2 (STDERR, APP/PROC/WEB)#
+#2026 08 09 17:34:31.877#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7611#
+[PollExecuteTaskStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:21:46.646742] npm notice To update run: npm install -g npm@12.0.2 (STDERR, APP/PROC/WEB)#
+#2026 08 09 17:34:31.877#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7611#
+[PollExecuteTaskStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:21:46.646745] npm notice (STDERR, APP/PROC/WEB)#
+#2026 08 09 17:34:31.877#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7611#
+[PollExecuteTaskStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:21:46.715767] Exit status 1 (STDOUT, APP/PROC/WEB)#
+#2026 08 09 17:34:31.877#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7611#
+[PollExecuteTaskStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:21:52.299937] Cell 77283d80-dfa7-40ba-ba4e-265aef112085 stopping instance 37e2e8fa-47db-45c4-72f7-2817 (STDOUT, CELL)#
+#2026 08 09 17:34:31.877#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7611#
+[PollExecuteTaskStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:21:52.299979] Cell 77283d80-dfa7-40ba-ba4e-265aef112085 destroying container for instance 37e2e8fa-47db-45c4-72f7-2817 (STDOUT, CELL)#
+#2026 08 09 17:34:31.877#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7611#
+[PollExecuteTaskStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:21:52.318308] Process has crashed with type: "web" (STDOUT, API)#
+#2026 08 09 17:34:31.877#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7611#
+[PollExecuteTaskStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:21:52.338452] App instance exited with guid 2290d370-ad79-4930-a70e-0c158a43e92e payload: {"instance"=>"37e2e8fa-47db-45c4-72f7-2817", "index"=>0, "cell_id"=>"77283d80-dfa7-40ba-ba4e-265aef112085", "reason"=>"CRASHED", "exit_description"=>"APP/PROC/WEB: Exited with status 1", "crash_count"=>8, "crash_timestamp"=>1786296112296949317, "version"=>"17689abc-df07-4ea4-aac7-84261b294d5c"} (STDOUT, API)#
+#2026 08 09 17:34:31.877#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7611#
+[PollExecuteTaskStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:21:52.481958] Exit status 137 (STDOUT, PROXY)#
+#2026 08 09 17:34:31.877#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7611#
+[PollExecuteTaskStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:21:55.042096] Cell 77283d80-dfa7-40ba-ba4e-265aef112085 successfully destroyed container for instance 37e2e8fa-47db-45c4-72f7-2817 (STDOUT, CELL)#
+#2026 08 09 17:34:31.877#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7611#
+[PollExecuteTaskStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:33:22.556599] Updated app with guid 2290d370-ad79-4930-a70e-0c158a43e92e ({"lifecycle"=>{"data"=>{"buildpacks"=>["nodejs_buildpack"]}, "type"=>"buildpack"}}) (STDOUT, API)#
+#2026 08 09 17:34:31.877#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7611#
+[PollExecuteTaskStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:33:22.651211] Updating process: "web" (STDOUT, API)#
+#2026 08 09 17:34:31.877#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7611#
+[PollExecuteTaskStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:33:31.763657] Uploading app package for app with guid 2290d370-ad79-4930-a70e-0c158a43e92e (STDOUT, API)#
+#2026 08 09 17:34:31.877#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7611#
+[PollExecuteTaskStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:33:31.962975] Updated app with guid 2290d370-ad79-4930-a70e-0c158a43e92e ({"environment_variables"=>"[PRIVATE DATA HIDDEN]"}) (STDOUT, API)#
+#2026 08 09 17:34:31.877#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7611#
+[PollExecuteTaskStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:33:42.043769] Stopping app with guid 2290d370-ad79-4930-a70e-0c158a43e92e (STDOUT, API)#
+#2026 08 09 17:34:31.877#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7611#
+[PollExecuteTaskStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:33:42.258024] Creating build for app with guid 2290d370-ad79-4930-a70e-0c158a43e92e (STDOUT, API)#
+#2026 08 09 17:34:31.877#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7611#
+[PollExecuteTaskStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:33:42.679798] Downloading nodejs_buildpack... (STDOUT, STG)#
+#2026 08 09 17:34:31.877#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7611#
+[PollExecuteTaskStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:33:42.712740] Downloaded nodejs_buildpack (STDOUT, STG)#
+#2026 08 09 17:34:31.877#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7611#
+[PollExecuteTaskStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:33:42.712823] Cell 77283d80-dfa7-40ba-ba4e-265aef112085 creating container for instance 2b23d9aa-4431-4a41-a6a9-0e609fdef54f (STDOUT, STG)#
+#2026 08 09 17:34:31.877#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7611#
+[PollExecuteTaskStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:33:43.515054] Security group rules were updated (STDOUT, STG)#
+#2026 08 09 17:34:31.877#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7611#
+[PollExecuteTaskStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:33:43.604161] Cell 77283d80-dfa7-40ba-ba4e-265aef112085 successfully created container for instance 2b23d9aa-4431-4a41-a6a9-0e609fdef54f (STDOUT, STG)#
+#2026 08 09 17:34:31.877#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7611#
+[PollExecuteTaskStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:33:45.142428] Downloading app package... (STDOUT, STG)#
+#2026 08 09 17:34:31.877#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7611#
+[PollExecuteTaskStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:33:45.142453] Downloading build artifacts cache... (STDOUT, STG)#
+#2026 08 09 17:34:31.877#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7611#
+[PollExecuteTaskStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:33:45.217563] Downloaded build artifacts cache (218B) (STDOUT, STG)#
+#2026 08 09 17:34:31.877#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7611#
+[PollExecuteTaskStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:33:45.561453] Downloaded app package (2.3M) (STDOUT, STG)#
+#2026 08 09 17:34:31.877#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7611#
+[PollExecuteTaskStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:33:45.691417] -----> Nodejs Buildpack version 1.9.2 (STDOUT, STG)#
+#2026 08 09 17:34:31.877#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7611#
+[PollExecuteTaskStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:33:45.852412] -----> Bootstrapping python (STDOUT, STG)#
+#2026 08 09 17:34:31.877#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7611#
+[PollExecuteTaskStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:33:45.852536] -----> Installing python 3.13.13 (STDOUT, STG)#
+#2026 08 09 17:34:31.877#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7611#
+[PollExecuteTaskStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:33:45.852694] Copy [/tmp/buildpacks/17bd89c67d092631/dependencies/268a5e3743d51a14b86ea9da64439307/python_3.13.13_linux_x64_cflinuxfs4_8311abbf.tgz] (STDOUT, STG)#
+#2026 08 09 17:34:31.877#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7611#
+[PollExecuteTaskStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:33:50.355914] -----> Installing binaries (STDOUT, STG)#
+#2026 08 09 17:34:31.877#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7611#
+[PollExecuteTaskStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:33:50.356124] engines.node (package.json): >=18 (STDOUT, STG)#
+#2026 08 09 17:34:31.877#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7611#
+[PollExecuteTaskStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:33:50.356138] engines.npm (package.json): unspecified (use default) (STDOUT, STG)#
+#2026 08 09 17:34:31.877#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7611#
+[PollExecuteTaskStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:33:50.356784] [31;1m**WARNING**[0m Dangerous semver range (>) in engines.node. See: http://docs.cloudfoundry.org/buildpacks/node/node-tips.html (STDOUT, STG)#
+#2026 08 09 17:34:31.877#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7611#
+[PollExecuteTaskStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:33:50.357052] -----> Installing node 24.15.0 (STDOUT, STG)#
+#2026 08 09 17:34:31.877#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7611#
+[PollExecuteTaskStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:33:50.357321] Copy [/tmp/buildpacks/17bd89c67d092631/dependencies/6441e97e6386f47ec4c16cfdf8db0a17/node_24.15.0_linux_x64_cflinuxfs4_1a62d98b.tgz] (STDOUT, STG)#
+#2026 08 09 17:34:31.877#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7611#
+[PollExecuteTaskStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:33:52.993126] Using default npm version: 11.12.1 (STDOUT, STG)#
+#2026 08 09 17:34:31.877#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7611#
+[PollExecuteTaskStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:33:52.993153] -----> Installing yarn 1.22.22 (STDOUT, STG)#
+#2026 08 09 17:34:31.877#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7611#
+[PollExecuteTaskStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:33:52.993272] Copy [/tmp/buildpacks/17bd89c67d092631/dependencies/e4fe26756e9984a665478d350474fa2e/yarn_1.22.22_linux_noarch_any-stack_b6132b86.tgz] (STDOUT, STG)#
+#2026 08 09 17:34:31.877#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7611#
+[PollExecuteTaskStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:33:53.406241] Installed yarn 1.22.22 (STDOUT, STG)#
+#2026 08 09 17:34:31.877#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7611#
+[PollExecuteTaskStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:33:53.406290] -----> Creating runtime environment (STDOUT, STG)#
+#2026 08 09 17:34:31.877#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7611#
+[PollExecuteTaskStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:33:53.407936] NODE_ENV=production (STDOUT, STG)#
+#2026 08 09 17:34:31.877#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7611#
+[PollExecuteTaskStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:33:53.407971] NODE_HOME=/tmp/contents2692863148/deps/0/node (STDOUT, STG)#
+#2026 08 09 17:34:31.877#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7611#
+[PollExecuteTaskStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:33:53.407973] NODE_MODULES_CACHE=true (STDOUT, STG)#
+#2026 08 09 17:34:31.877#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7611#
+[PollExecuteTaskStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:33:53.407975] NODE_VERBOSE=false (STDOUT, STG)#
+#2026 08 09 17:34:31.877#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7611#
+[PollExecuteTaskStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:33:53.407978] NPM_CONFIG_LOGLEVEL=error (STDOUT, STG)#
+#2026 08 09 17:34:31.877#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7611#
+[PollExecuteTaskStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:33:53.407983] NPM_CONFIG_PRODUCTION=true (STDOUT, STG)#
+#2026 08 09 17:34:31.877#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7611#
+[PollExecuteTaskStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:33:53.407993] -----> Building dependencies (STDOUT, STG)#
+#2026 08 09 17:34:31.877#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7611#
+[PollExecuteTaskStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:33:53.407995] Prebuild detected (node_modules already exists) (STDOUT, STG)#
+#2026 08 09 17:34:31.877#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7611#
+[PollExecuteTaskStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:33:53.408102] Rebuilding any native modules (STDOUT, STG)#
+#2026 08 09 17:34:31.877#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7611#
+[PollExecuteTaskStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:33:53.927291] rebuilt dependencies successfully (STDOUT, STG)#
+#2026 08 09 17:34:31.877#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7611#
+[PollExecuteTaskStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:33:53.988569] Installing any new modules (package.json + package-lock.json) (STDOUT, STG)#
+#2026 08 09 17:34:31.877#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7611#
+[PollExecuteTaskStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:33:54.437162] up to date in 370ms (STDOUT, STG)#
+#2026 08 09 17:34:31.877#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7611#
+[PollExecuteTaskStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:33:54.437813] 4 packages are looking for funding (STDOUT, STG)#
+#2026 08 09 17:34:31.877#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7611#
+[PollExecuteTaskStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:33:54.437995] run `npm fund` for details (STDOUT, STG)#
+#2026 08 09 17:34:31.877#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7611#
+[PollExecuteTaskStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:33:55.142757] Contrast Security no credentials found. Will not write environment files. (STDOUT, STG)#
+#2026 08 09 17:34:31.877#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7611#
+[PollExecuteTaskStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:34:04.721032] Exit status 0 (STDOUT, STG)#
+#2026 08 09 17:34:31.877#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7611#
+[PollExecuteTaskStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:34:04.721074] Uploading droplet, build artifacts cache... (STDOUT, STG)#
+#2026 08 09 17:34:31.877#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7611#
+[PollExecuteTaskStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:34:04.721131] Uploading droplet... (STDOUT, STG)#
+#2026 08 09 17:34:31.877#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7611#
+[PollExecuteTaskStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:34:04.721437] Uploading build artifacts cache... (STDOUT, STG)#
+#2026 08 09 17:34:31.877#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7611#
+[PollExecuteTaskStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:34:04.750677] Uploaded build artifacts cache (222B) (STDOUT, STG)#
+#2026 08 09 17:34:31.877#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7611#
+[PollExecuteTaskStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:34:05.451091] Creating droplet for app with guid 2290d370-ad79-4930-a70e-0c158a43e92e (STDOUT, API)#
+#2026 08 09 17:34:31.877#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7611#
+[PollExecuteTaskStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:34:10.518533] Uploaded droplet (58.6M) (STDOUT, STG)#
+#2026 08 09 17:34:31.877#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7611#
+[PollExecuteTaskStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:34:10.539499] Uploading complete (STDOUT, STG)#
+#2026 08 09 17:34:31.877#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7611#
+[PollExecuteTaskStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:34:11.884223] Cell 77283d80-dfa7-40ba-ba4e-265aef112085 stopping instance 2b23d9aa-4431-4a41-a6a9-0e609fdef54f (STDOUT, STG)#
+#2026 08 09 17:34:31.877#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7611#
+[PollExecuteTaskStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:34:11.884261] Cell 77283d80-dfa7-40ba-ba4e-265aef112085 destroying container for instance 2b23d9aa-4431-4a41-a6a9-0e609fdef54f (STDOUT, STG)#
+#2026 08 09 17:34:31.877#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7611#
+[PollExecuteTaskStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:34:11.923779] Staging complete for build 2b23d9aa-4431-4a41-a6a9-0e609fdef54f (STDOUT, API)#
+#2026 08 09 17:34:31.877#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7611#
+[PollExecuteTaskStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:34:14.532921] Cell 77283d80-dfa7-40ba-ba4e-265aef112085 successfully destroyed container for instance 2b23d9aa-4431-4a41-a6a9-0e609fdef54f (STDOUT, STG)#
+#2026 08 09 17:34:31.877#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7611#
+[PollExecuteTaskStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:34:21.907119] Updated app with guid 2290d370-ad79-4930-a70e-0c158a43e92e ({:droplet_guid=>"de8bcdc3-1e16-42a7-aeac-946d535ed5e5"}) (STDOUT, API)#
+#2026 08 09 17:34:31.877#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7611#
+[PollExecuteTaskStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:34:22.362852] Cell c839c7b1-088e-41af-b9b7-66256aacd457 creating container for instance e6c0220b-b85d-4c9f-9dee-c1adc5361796 (STDOUT, CELL)#
+#2026 08 09 17:34:31.877#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7611#
+[PollExecuteTaskStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:34:23.199820] Security group rules were updated (STDOUT, CELL)#
+#2026 08 09 17:34:31.877#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7611#
+[PollExecuteTaskStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:34:23.431566] Cell c839c7b1-088e-41af-b9b7-66256aacd457 successfully created container for instance e6c0220b-b85d-4c9f-9dee-c1adc5361796 (STDOUT, CELL)#
+#2026 08 09 17:34:31.877#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7611#
+[PollExecuteTaskStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:34:28.062633] Invoking pre-start scripts. (STDOUT, APP/TASK/deploy)#
+#2026 08 09 17:34:31.877#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7611#
+[PollExecuteTaskStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:34:28.263117] Invoking start command. (STDOUT, APP/TASK/deploy)#
+#2026 08 09 17:34:31.877#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7611#
+[PollExecuteTaskStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:34:28.718724] > start (STDOUT, APP/TASK/deploy)#
+#2026 08 09 17:34:31.877#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7611#
+[PollExecuteTaskStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:34:28.718755] > node node_modules/@sap/hdi-deploy/deploy.js --use-hdb --parameter com.sap.hana.di.table/try_fast_table_migration=true (STDOUT, APP/TASK/deploy)#
+#2026 08 09 17:34:31.877#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7611#
+[PollExecuteTaskStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:34:28.869071] VCAP_SERVICES: (STDOUT, APP/TASK/deploy)#
+#2026 08 09 17:34:31.877#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7611#
+[PollExecuteTaskStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:34:28.869567] { (STDOUT, APP/TASK/deploy)#
+#2026 08 09 17:34:31.877#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7611#
+[PollExecuteTaskStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:34:28.869585] "hana": [ (STDOUT, APP/TASK/deploy)#
+#2026 08 09 17:34:31.877#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7611#
+[PollExecuteTaskStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:34:28.869589] { (STDOUT, APP/TASK/deploy)#
+#2026 08 09 17:34:31.877#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7611#
+[PollExecuteTaskStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:34:28.869592] "name": "Materialcreation-db", (STDOUT, APP/TASK/deploy)#
+#2026 08 09 17:34:31.877#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7611#
+[PollExecuteTaskStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:34:28.869596] "label": "hana", (STDOUT, APP/TASK/deploy)#
+#2026 08 09 17:34:31.877#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7611#
+[PollExecuteTaskStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:34:28.869599] "plan": "hdi-shared", (STDOUT, APP/TASK/deploy)#
+#2026 08 09 17:34:31.877#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7611#
+[PollExecuteTaskStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:34:28.869602] "credentials": { (STDOUT, APP/TASK/deploy)#
+#2026 08 09 17:34:31.877#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7611#
+[PollExecuteTaskStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:34:28.869605] "schema": "28E151813CC846189A640EC7D75B2833", (STDOUT, APP/TASK/deploy)#
+#2026 08 09 17:34:31.877#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7611#
+[PollExecuteTaskStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:34:28.869611] "database_id": "3e39b736-b06b-4373-aa83-36530c12e745", (STDOUT, APP/TASK/deploy)#
+#2026 08 09 17:34:31.877#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7611#
+[PollExecuteTaskStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:34:28.869615] "user": "28E151813CC846189A640EC7D75B2833_CHERR3589U2O4K1UNPP05PN8I_RT", (STDOUT, APP/TASK/deploy)#
+#2026 08 09 17:34:31.877#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7611#
+[PollExecuteTaskStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:34:28.869618] "hdi_user": "28E151813CC846189A640EC7D75B2833_CHERR3589U2O4K1UNPP05PN8I_DT" (STDOUT, APP/TASK/deploy)#
+#2026 08 09 17:34:31.877#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7611#
+[PollExecuteTaskStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:34:28.869623] }, (STDOUT, APP/TASK/deploy)#
+#2026 08 09 17:34:31.877#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7611#
+[PollExecuteTaskStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:34:28.869626] "tags": [ (STDOUT, APP/TASK/deploy)#
+#2026 08 09 17:34:31.877#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7611#
+[PollExecuteTaskStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:34:28.869629] "hana", (STDOUT, APP/TASK/deploy)#
+#2026 08 09 17:34:31.877#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7611#
+[PollExecuteTaskStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:34:28.869631] "database", (STDOUT, APP/TASK/deploy)#
+#2026 08 09 17:34:31.877#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7611#
+[PollExecuteTaskStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:34:28.869634] "relational" (STDOUT, APP/TASK/deploy)#
+#2026 08 09 17:34:31.877#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7611#
+[PollExecuteTaskStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:34:28.869639] ] (STDOUT, APP/TASK/deploy)#
+#2026 08 09 17:34:31.877#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7611#
+[PollExecuteTaskStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:34:28.869642] } (STDOUT, APP/TASK/deploy)#
+#2026 08 09 17:34:31.877#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7611#
+[PollExecuteTaskStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:34:28.869644] ] (STDOUT, APP/TASK/deploy)#
+#2026 08 09 17:34:31.877#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7611#
+[PollExecuteTaskStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:34:28.869647] } (STDOUT, APP/TASK/deploy)#
+#2026 08 09 17:34:41.918#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7621#
+[PollExecuteTaskStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:34:33.151753] @sap/hdi-deploy, version 5.7.0 (mode default), server version unknown (0.0.0.0), cloud version , node version 24.15.0, HDI version -1, container API version -1 (STDOUT, APP/TASK/deploy)#
+#2026 08 09 17:34:41.918#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7621#
+[PollExecuteTaskStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:34:33.151829] Deployment started at 2026-08-09 17:34:33 (STDOUT, APP/TASK/deploy)#
+#2026 08 09 17:34:41.918#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7621#
+[PollExecuteTaskStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:34:33.156677] Using hdb@2.29.5 for connection (STDOUT, APP/TASK/deploy)#
+#2026 08 09 17:34:41.918#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7621#
+[PollExecuteTaskStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:34:33.156770] Detection of server version failed; root cause: HANA Database instance is stopped (STDOUT, APP/TASK/deploy)#
+#2026 08 09 17:34:41.918#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7621#
+[PollExecuteTaskStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:34:33.156815] Detection of cloud version failed; root cause: HANA Database instance is stopped (STDOUT, APP/TASK/deploy)#
+#2026 08 09 17:34:41.918#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7621#
+[PollExecuteTaskStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:34:33.156854] Detection of container API version failed; root cause: HANA Database instance is stopped (STDOUT, APP/TASK/deploy)#
+#2026 08 09 17:34:41.918#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7621#
+[PollExecuteTaskStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:34:33.156889] Detection of HDI version failed; root cause: HANA Database instance is stopped (STDOUT, APP/TASK/deploy)#
+#2026 08 09 17:34:41.918#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7621#
+[PollExecuteTaskStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:34:33.157328] Deployment ended at 2026-08-09 17:34:33 (STDOUT, APP/TASK/deploy)#
+#2026 08 09 17:34:41.918#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7621#
+[PollExecuteTaskStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:34:33.157544] Error: Option parameter is not supported by the server; based on detected server version unknown (STDERR, APP/TASK/deploy)#
+#2026 08 09 17:34:41.918#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7621#
+[PollExecuteTaskStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:34:33.157707] (4s 395ms) (STDOUT, APP/TASK/deploy)#
+#2026 08 09 17:34:41.918#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7621#
+[PollExecuteTaskStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:34:33.179099] npm notice (STDERR, APP/TASK/deploy)#
+#2026 08 09 17:34:41.918#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7621#
+[PollExecuteTaskStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:34:33.179130] npm notice New major version of npm available! 11.12.1 -> 12.0.2 (STDERR, APP/TASK/deploy)#
+#2026 08 09 17:34:41.918#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7621#
+[PollExecuteTaskStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:34:33.179136] npm notice Changelog: https://github.com/npm/cli/releases/tag/v12.0.2 (STDERR, APP/TASK/deploy)#
+#2026 08 09 17:34:41.918#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7621#
+[PollExecuteTaskStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:34:33.179139] npm notice To update run: npm install -g npm@12.0.2 (STDERR, APP/TASK/deploy)#
+#2026 08 09 17:34:41.918#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7621#
+[PollExecuteTaskStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:34:33.179140] npm notice (STDERR, APP/TASK/deploy)#
+#2026 08 09 17:34:41.918#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7621#
+[PollExecuteTaskStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:34:33.295470] Exit status 1 (STDOUT, APP/TASK/deploy)#
+#2026 08 09 17:34:41.918#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7621#
+[PollExecuteTaskStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:34:33.825353] Cell c839c7b1-088e-41af-b9b7-66256aacd457 stopping instance e6c0220b-b85d-4c9f-9dee-c1adc5361796 (STDOUT, CELL)#
+#2026 08 09 17:34:41.918#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7621#
+[PollExecuteTaskStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:34:33.825396] Cell c839c7b1-088e-41af-b9b7-66256aacd457 destroying container for instance e6c0220b-b85d-4c9f-9dee-c1adc5361796 (STDOUT, CELL)#
+#2026 08 09 17:34:41.918#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7621#
+[PollExecuteTaskStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:34:36.687569] Cell c839c7b1-088e-41af-b9b7-66256aacd457 successfully destroyed container for instance e6c0220b-b85d-4c9f-9dee-c1adc5361796 (STDOUT, CELL)#
+#2026 08 09 17:34:52.028#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7628#
+[PollExecuteTaskStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:34:33.151753] @sap/hdi-deploy, version 5.7.0 (mode default), server version unknown (0.0.0.0), cloud version , node version 24.15.0, HDI version -1, container API version -1 (STDOUT, APP/TASK/deploy)#
+#2026 08 09 17:34:52.028#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7628#
+[PollExecuteTaskStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:34:33.151829] Deployment started at 2026-08-09 17:34:33 (STDOUT, APP/TASK/deploy)#
+#2026 08 09 17:34:52.028#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7628#
+[PollExecuteTaskStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:34:33.156677] Using hdb@2.29.5 for connection (STDOUT, APP/TASK/deploy)#
+#2026 08 09 17:34:52.028#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7628#
+[PollExecuteTaskStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:34:33.156770] Detection of server version failed; root cause: HANA Database instance is stopped (STDOUT, APP/TASK/deploy)#
+#2026 08 09 17:34:52.028#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7628#
+[PollExecuteTaskStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:34:33.156815] Detection of cloud version failed; root cause: HANA Database instance is stopped (STDOUT, APP/TASK/deploy)#
+#2026 08 09 17:34:52.028#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7628#
+[PollExecuteTaskStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:34:33.156854] Detection of container API version failed; root cause: HANA Database instance is stopped (STDOUT, APP/TASK/deploy)#
+#2026 08 09 17:34:52.028#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7628#
+[PollExecuteTaskStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:34:33.156889] Detection of HDI version failed; root cause: HANA Database instance is stopped (STDOUT, APP/TASK/deploy)#
+#2026 08 09 17:34:52.028#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7628#
+[PollExecuteTaskStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:34:33.157328] Deployment ended at 2026-08-09 17:34:33 (STDOUT, APP/TASK/deploy)#
+#2026 08 09 17:34:52.028#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7628#
+[PollExecuteTaskStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:34:33.157544] Error: Option parameter is not supported by the server; based on detected server version unknown (STDERR, APP/TASK/deploy)#
+#2026 08 09 17:34:52.028#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7628#
+[PollExecuteTaskStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:34:33.157707] (4s 395ms) (STDOUT, APP/TASK/deploy)#
+#2026 08 09 17:34:52.028#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7628#
+[PollExecuteTaskStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:34:33.179099] npm notice (STDERR, APP/TASK/deploy)#
+#2026 08 09 17:34:52.028#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7628#
+[PollExecuteTaskStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:34:33.179130] npm notice New major version of npm available! 11.12.1 -> 12.0.2 (STDERR, APP/TASK/deploy)#
+#2026 08 09 17:34:52.028#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7628#
+[PollExecuteTaskStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:34:33.179136] npm notice Changelog: https://github.com/npm/cli/releases/tag/v12.0.2 (STDERR, APP/TASK/deploy)#
+#2026 08 09 17:34:52.028#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7628#
+[PollExecuteTaskStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:34:33.179139] npm notice To update run: npm install -g npm@12.0.2 (STDERR, APP/TASK/deploy)#
+#2026 08 09 17:34:52.028#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7628#
+[PollExecuteTaskStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:34:33.179140] npm notice (STDERR, APP/TASK/deploy)#
+#2026 08 09 17:34:52.028#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7628#
+[PollExecuteTaskStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:34:33.295470] Exit status 1 (STDOUT, APP/TASK/deploy)#
+#2026 08 09 17:34:52.028#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7628#
+[PollExecuteTaskStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:34:33.825353] Cell c839c7b1-088e-41af-b9b7-66256aacd457 stopping instance e6c0220b-b85d-4c9f-9dee-c1adc5361796 (STDOUT, CELL)#
+#2026 08 09 17:34:52.028#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7628#
+[PollExecuteTaskStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:34:33.825396] Cell c839c7b1-088e-41af-b9b7-66256aacd457 destroying container for instance e6c0220b-b85d-4c9f-9dee-c1adc5361796 (STDOUT, CELL)#
+#2026 08 09 17:34:52.028#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7628#
+[PollExecuteTaskStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:34:36.687569] Cell c839c7b1-088e-41af-b9b7-66256aacd457 successfully destroyed container for instance e6c0220b-b85d-4c9f-9dee-c1adc5361796 (STDOUT, CELL)#
+#2026 08 09 17:34:52.028#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7628#
+[PollExecuteTaskStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:34:42.696305] Cell 684caff8-89cd-492b-be01-b3d0835f1763 creating container for instance e4dd3ea7-93bc-4a1a-97a3-14cacfbc08aa (STDOUT, CELL)#
+#2026 08 09 17:34:52.028#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7628#
+[PollExecuteTaskStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:34:43.502443] Security group rules were updated (STDOUT, CELL)#
+#2026 08 09 17:34:52.028#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7628#
+[PollExecuteTaskStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:34:43.591426] Cell 684caff8-89cd-492b-be01-b3d0835f1763 successfully created container for instance e4dd3ea7-93bc-4a1a-97a3-14cacfbc08aa (STDOUT, CELL)#
+#2026 08 09 17:34:52.028#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7628#
+[PollExecuteTaskStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:34:49.266746] Invoking pre-start scripts. (STDOUT, APP/TASK/deploy)#
+#2026 08 09 17:34:52.028#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7628#
+[PollExecuteTaskStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:34:49.470573] Invoking start command. (STDOUT, APP/TASK/deploy)#
+#2026 08 09 17:34:52.028#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7628#
+[PollExecuteTaskStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:34:49.937212] > start (STDOUT, APP/TASK/deploy)#
+#2026 08 09 17:34:52.028#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7628#
+[PollExecuteTaskStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:34:49.937248] > node node_modules/@sap/hdi-deploy/deploy.js --use-hdb --parameter com.sap.hana.di.table/try_fast_table_migration=true (STDOUT, APP/TASK/deploy)#
+#2026 08 09 17:34:52.028#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7628#
+[PollExecuteTaskStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:34:50.095426] VCAP_SERVICES: (STDOUT, APP/TASK/deploy)#
+#2026 08 09 17:34:52.028#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7628#
+[PollExecuteTaskStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:34:50.102057] { (STDOUT, APP/TASK/deploy)#
+#2026 08 09 17:34:52.028#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7628#
+[PollExecuteTaskStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:34:50.102084] "hana": [ (STDOUT, APP/TASK/deploy)#
+#2026 08 09 17:34:52.028#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7628#
+[PollExecuteTaskStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:34:50.102088] { (STDOUT, APP/TASK/deploy)#
+#2026 08 09 17:34:52.028#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7628#
+[PollExecuteTaskStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:34:50.102095] "name": "Materialcreation-db", (STDOUT, APP/TASK/deploy)#
+#2026 08 09 17:34:52.028#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7628#
+[PollExecuteTaskStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:34:50.102103] "label": "hana", (STDOUT, APP/TASK/deploy)#
+#2026 08 09 17:34:52.028#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7628#
+[PollExecuteTaskStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:34:50.102108] "plan": "hdi-shared", (STDOUT, APP/TASK/deploy)#
+#2026 08 09 17:34:52.028#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7628#
+[PollExecuteTaskStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:34:50.102110] "credentials": { (STDOUT, APP/TASK/deploy)#
+#2026 08 09 17:34:52.028#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7628#
+[PollExecuteTaskStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:34:50.102113] "schema": "28E151813CC846189A640EC7D75B2833", (STDOUT, APP/TASK/deploy)#
+#2026 08 09 17:34:52.028#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7628#
+[PollExecuteTaskStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:34:50.102116] "database_id": "3e39b736-b06b-4373-aa83-36530c12e745", (STDOUT, APP/TASK/deploy)#
+#2026 08 09 17:34:52.028#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7628#
+[PollExecuteTaskStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:34:50.102119] "user": "28E151813CC846189A640EC7D75B2833_CHERR3589U2O4K1UNPP05PN8I_RT", (STDOUT, APP/TASK/deploy)#
+#2026 08 09 17:34:52.028#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7628#
+[PollExecuteTaskStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:34:50.102122] "hdi_user": "28E151813CC846189A640EC7D75B2833_CHERR3589U2O4K1UNPP05PN8I_DT" (STDOUT, APP/TASK/deploy)#
+#2026 08 09 17:34:52.028#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7628#
+[PollExecuteTaskStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:34:50.102124] }, (STDOUT, APP/TASK/deploy)#
+#2026 08 09 17:34:52.028#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7628#
+[PollExecuteTaskStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:34:50.102126] "tags": [ (STDOUT, APP/TASK/deploy)#
+#2026 08 09 17:34:52.028#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7628#
+[PollExecuteTaskStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:34:50.102129] "hana", (STDOUT, APP/TASK/deploy)#
+#2026 08 09 17:34:52.028#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7628#
+[PollExecuteTaskStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:34:50.102131] "database", (STDOUT, APP/TASK/deploy)#
+#2026 08 09 17:34:52.028#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7628#
+[PollExecuteTaskStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:34:50.102135] "relational" (STDOUT, APP/TASK/deploy)#
+#2026 08 09 17:34:52.028#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7628#
+[PollExecuteTaskStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:34:50.102138] ] (STDOUT, APP/TASK/deploy)#
+#2026 08 09 17:34:52.028#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7628#
+[PollExecuteTaskStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:34:50.102140] } (STDOUT, APP/TASK/deploy)#
+#2026 08 09 17:34:52.028#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7628#
+[PollExecuteTaskStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:34:50.102143] ] (STDOUT, APP/TASK/deploy)#
+#2026 08 09 17:34:52.028#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7628#
+[PollExecuteTaskStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:34:50.102145] } (STDOUT, APP/TASK/deploy)#
+#2026 08 09 17:35:02.038#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7636#
+[PollExecuteTaskStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:34:54.411576] @sap/hdi-deploy, version 5.7.0 (mode default), server version unknown (0.0.0.0), cloud version , node version 24.15.0, HDI version -1, container API version -1 (STDOUT, APP/TASK/deploy)#
+#2026 08 09 17:35:02.038#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7636#
+[PollExecuteTaskStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:34:54.411630] Deployment started at 2026-08-09 17:34:54 (STDOUT, APP/TASK/deploy)#
+#2026 08 09 17:35:02.038#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7636#
+[PollExecuteTaskStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:34:54.411941] Using hdb@2.29.5 for connection (STDOUT, APP/TASK/deploy)#
+#2026 08 09 17:35:02.038#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7636#
+[PollExecuteTaskStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:34:54.411986] Detection of server version failed; root cause: HANA Database instance is stopped (STDOUT, APP/TASK/deploy)#
+#2026 08 09 17:35:02.038#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7636#
+[PollExecuteTaskStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:34:54.412011] Detection of cloud version failed; root cause: HANA Database instance is stopped (STDOUT, APP/TASK/deploy)#
+#2026 08 09 17:35:02.038#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7636#
+[PollExecuteTaskStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:34:54.412048] Detection of container API version failed; root cause: HANA Database instance is stopped (STDOUT, APP/TASK/deploy)#
+#2026 08 09 17:35:02.038#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7636#
+[PollExecuteTaskStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:34:54.412112] Detection of HDI version failed; root cause: HANA Database instance is stopped (STDOUT, APP/TASK/deploy)#
+#2026 08 09 17:35:02.038#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7636#
+[PollExecuteTaskStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:34:54.412644] Deployment ended at 2026-08-09 17:34:54 (STDOUT, APP/TASK/deploy)#
+#2026 08 09 17:35:02.038#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7636#
+[PollExecuteTaskStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:34:54.413249] Error: Option parameter is not supported by the server; based on detected server version unknown (STDERR, APP/TASK/deploy)#
+#2026 08 09 17:35:02.038#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7636#
+[PollExecuteTaskStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:34:54.413304] (4s 432ms) (STDOUT, APP/TASK/deploy)#
+#2026 08 09 17:35:02.038#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7636#
+[PollExecuteTaskStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:34:54.428362] npm notice (STDERR, APP/TASK/deploy)#
+#2026 08 09 17:35:02.038#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7636#
+[PollExecuteTaskStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:34:54.428388] npm notice New major version of npm available! 11.12.1 -> 12.0.2 (STDERR, APP/TASK/deploy)#
+#2026 08 09 17:35:02.038#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7636#
+[PollExecuteTaskStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:34:54.428398] npm notice Changelog: https://github.com/npm/cli/releases/tag/v12.0.2 (STDERR, APP/TASK/deploy)#
+#2026 08 09 17:35:02.038#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7636#
+[PollExecuteTaskStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:34:54.428401] npm notice To update run: npm install -g npm@12.0.2 (STDERR, APP/TASK/deploy)#
+#2026 08 09 17:35:02.038#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7636#
+[PollExecuteTaskStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:34:54.428403] npm notice (STDERR, APP/TASK/deploy)#
+#2026 08 09 17:35:02.038#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7636#
+[PollExecuteTaskStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:34:54.512521] Exit status 1 (STDOUT, APP/TASK/deploy)#
+#2026 08 09 17:35:02.038#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7636#
+[PollExecuteTaskStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:34:54.853398] Cell 684caff8-89cd-492b-be01-b3d0835f1763 stopping instance e4dd3ea7-93bc-4a1a-97a3-14cacfbc08aa (STDOUT, CELL)#
+#2026 08 09 17:35:02.038#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7636#
+[PollExecuteTaskStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:34:54.853434] Cell 684caff8-89cd-492b-be01-b3d0835f1763 destroying container for instance e4dd3ea7-93bc-4a1a-97a3-14cacfbc08aa (STDOUT, CELL)#
+#2026 08 09 17:35:02.038#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7636#
+[PollExecuteTaskStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:34:57.606570] Cell 684caff8-89cd-492b-be01-b3d0835f1763 successfully destroyed container for instance e4dd3ea7-93bc-4a1a-97a3-14cacfbc08aa (STDOUT, CELL)#
+#2026 08 09 17:35:12.093#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7646#
+[PollExecuteTaskStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:34:54.411576] @sap/hdi-deploy, version 5.7.0 (mode default), server version unknown (0.0.0.0), cloud version , node version 24.15.0, HDI version -1, container API version -1 (STDOUT, APP/TASK/deploy)#
+#2026 08 09 17:35:12.093#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7646#
+[PollExecuteTaskStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:34:54.411630] Deployment started at 2026-08-09 17:34:54 (STDOUT, APP/TASK/deploy)#
+#2026 08 09 17:35:12.093#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7646#
+[PollExecuteTaskStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:34:54.411941] Using hdb@2.29.5 for connection (STDOUT, APP/TASK/deploy)#
+#2026 08 09 17:35:12.093#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7646#
+[PollExecuteTaskStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:34:54.411986] Detection of server version failed; root cause: HANA Database instance is stopped (STDOUT, APP/TASK/deploy)#
+#2026 08 09 17:35:12.093#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7646#
+[PollExecuteTaskStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:34:54.412011] Detection of cloud version failed; root cause: HANA Database instance is stopped (STDOUT, APP/TASK/deploy)#
+#2026 08 09 17:35:12.093#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7646#
+[PollExecuteTaskStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:34:54.412048] Detection of container API version failed; root cause: HANA Database instance is stopped (STDOUT, APP/TASK/deploy)#
+#2026 08 09 17:35:12.093#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7646#
+[PollExecuteTaskStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:34:54.412112] Detection of HDI version failed; root cause: HANA Database instance is stopped (STDOUT, APP/TASK/deploy)#
+#2026 08 09 17:35:12.093#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7646#
+[PollExecuteTaskStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:34:54.412644] Deployment ended at 2026-08-09 17:34:54 (STDOUT, APP/TASK/deploy)#
+#2026 08 09 17:35:12.093#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7646#
+[PollExecuteTaskStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:34:54.413249] Error: Option parameter is not supported by the server; based on detected server version unknown (STDERR, APP/TASK/deploy)#
+#2026 08 09 17:35:12.093#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7646#
+[PollExecuteTaskStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:34:54.413304] (4s 432ms) (STDOUT, APP/TASK/deploy)#
+#2026 08 09 17:35:12.093#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7646#
+[PollExecuteTaskStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:34:54.428362] npm notice (STDERR, APP/TASK/deploy)#
+#2026 08 09 17:35:12.093#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7646#
+[PollExecuteTaskStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:34:54.428388] npm notice New major version of npm available! 11.12.1 -> 12.0.2 (STDERR, APP/TASK/deploy)#
+#2026 08 09 17:35:12.093#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7646#
+[PollExecuteTaskStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:34:54.428398] npm notice Changelog: https://github.com/npm/cli/releases/tag/v12.0.2 (STDERR, APP/TASK/deploy)#
+#2026 08 09 17:35:12.093#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7646#
+[PollExecuteTaskStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:34:54.428401] npm notice To update run: npm install -g npm@12.0.2 (STDERR, APP/TASK/deploy)#
+#2026 08 09 17:35:12.093#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7646#
+[PollExecuteTaskStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:34:54.428403] npm notice (STDERR, APP/TASK/deploy)#
+#2026 08 09 17:35:12.093#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7646#
+[PollExecuteTaskStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:34:54.512521] Exit status 1 (STDOUT, APP/TASK/deploy)#
+#2026 08 09 17:35:12.093#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7646#
+[PollExecuteTaskStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:34:54.853398] Cell 684caff8-89cd-492b-be01-b3d0835f1763 stopping instance e4dd3ea7-93bc-4a1a-97a3-14cacfbc08aa (STDOUT, CELL)#
+#2026 08 09 17:35:12.093#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7646#
+[PollExecuteTaskStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:34:54.853434] Cell 684caff8-89cd-492b-be01-b3d0835f1763 destroying container for instance e4dd3ea7-93bc-4a1a-97a3-14cacfbc08aa (STDOUT, CELL)#
+#2026 08 09 17:35:12.093#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7646#
+[PollExecuteTaskStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:34:57.606570] Cell 684caff8-89cd-492b-be01-b3d0835f1763 successfully destroyed container for instance e4dd3ea7-93bc-4a1a-97a3-14cacfbc08aa (STDOUT, CELL)#
+#2026 08 09 17:35:12.093#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7646#
+[PollExecuteTaskStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:35:04.054756] Cell 684caff8-89cd-492b-be01-b3d0835f1763 creating container for instance 65cd2b33-d93a-46f0-91ef-937c3b53210f (STDOUT, CELL)#
+#2026 08 09 17:35:12.093#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7646#
+[PollExecuteTaskStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:35:04.993176] Security group rules were updated (STDOUT, CELL)#
+#2026 08 09 17:35:12.093#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7646#
+[PollExecuteTaskStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:35:05.300124] Cell 684caff8-89cd-492b-be01-b3d0835f1763 successfully created container for instance 65cd2b33-d93a-46f0-91ef-937c3b53210f (STDOUT, CELL)#
+#2026 08 09 17:35:12.093#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7646#
+[PollExecuteTaskStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:35:09.715595] Invoking pre-start scripts. (STDOUT, APP/TASK/deploy)#
+#2026 08 09 17:35:12.093#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7646#
+[PollExecuteTaskStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:35:09.919780] Invoking start command. (STDOUT, APP/TASK/deploy)#
+#2026 08 09 17:35:12.093#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7646#
+[PollExecuteTaskStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:35:10.406329] > start (STDOUT, APP/TASK/deploy)#
+#2026 08 09 17:35:12.093#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7646#
+[PollExecuteTaskStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:35:10.406369] > node node_modules/@sap/hdi-deploy/deploy.js --use-hdb --parameter com.sap.hana.di.table/try_fast_table_migration=true (STDOUT, APP/TASK/deploy)#
+#2026 08 09 17:35:12.093#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7646#
+[PollExecuteTaskStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:35:10.569323] VCAP_SERVICES: (STDOUT, APP/TASK/deploy)#
+#2026 08 09 17:35:12.093#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7646#
+[PollExecuteTaskStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:35:10.570663] { (STDOUT, APP/TASK/deploy)#
+#2026 08 09 17:35:12.093#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7646#
+[PollExecuteTaskStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:35:10.570675] "hana": [ (STDOUT, APP/TASK/deploy)#
+#2026 08 09 17:35:12.093#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7646#
+[PollExecuteTaskStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:35:10.570679] { (STDOUT, APP/TASK/deploy)#
+#2026 08 09 17:35:12.093#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7646#
+[PollExecuteTaskStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:35:10.570682] "name": "Materialcreation-db", (STDOUT, APP/TASK/deploy)#
+#2026 08 09 17:35:12.093#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7646#
+[PollExecuteTaskStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:35:10.570685] "label": "hana", (STDOUT, APP/TASK/deploy)#
+#2026 08 09 17:35:12.093#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7646#
+[PollExecuteTaskStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:35:10.570692] "plan": "hdi-shared", (STDOUT, APP/TASK/deploy)#
+#2026 08 09 17:35:12.093#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7646#
+[PollExecuteTaskStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:35:10.570694] "credentials": { (STDOUT, APP/TASK/deploy)#
+#2026 08 09 17:35:12.093#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7646#
+[PollExecuteTaskStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:35:10.570700] "schema": "28E151813CC846189A640EC7D75B2833", (STDOUT, APP/TASK/deploy)#
+#2026 08 09 17:35:12.093#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7646#
+[PollExecuteTaskStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:35:10.570703] "database_id": "3e39b736-b06b-4373-aa83-36530c12e745", (STDOUT, APP/TASK/deploy)#
+#2026 08 09 17:35:12.093#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7646#
+[PollExecuteTaskStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:35:10.570706] "user": "28E151813CC846189A640EC7D75B2833_CHERR3589U2O4K1UNPP05PN8I_RT", (STDOUT, APP/TASK/deploy)#
+#2026 08 09 17:35:12.093#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7646#
+[PollExecuteTaskStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:35:10.570711] "hdi_user": "28E151813CC846189A640EC7D75B2833_CHERR3589U2O4K1UNPP05PN8I_DT" (STDOUT, APP/TASK/deploy)#
+#2026 08 09 17:35:12.093#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7646#
+[PollExecuteTaskStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:35:10.570713] }, (STDOUT, APP/TASK/deploy)#
+#2026 08 09 17:35:12.093#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7646#
+[PollExecuteTaskStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:35:10.570715] "tags": [ (STDOUT, APP/TASK/deploy)#
+#2026 08 09 17:35:12.093#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7646#
+[PollExecuteTaskStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:35:10.570717] "hana", (STDOUT, APP/TASK/deploy)#
+#2026 08 09 17:35:12.093#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7646#
+[PollExecuteTaskStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:35:10.570719] "database", (STDOUT, APP/TASK/deploy)#
+#2026 08 09 17:35:12.093#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7646#
+[PollExecuteTaskStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:35:10.570722] "relational" (STDOUT, APP/TASK/deploy)#
+#2026 08 09 17:35:12.093#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7646#
+[PollExecuteTaskStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:35:10.570724] ] (STDOUT, APP/TASK/deploy)#
+#2026 08 09 17:35:12.093#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7646#
+[PollExecuteTaskStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:35:10.570726] } (STDOUT, APP/TASK/deploy)#
+#2026 08 09 17:35:12.093#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7646#
+[PollExecuteTaskStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:35:10.570729] ] (STDOUT, APP/TASK/deploy)#
+#2026 08 09 17:35:12.093#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7646#
+[PollExecuteTaskStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:35:10.570734] } (STDOUT, APP/TASK/deploy)#
+#2026 08 09 17:35:22.124#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7652#
+[PollExecuteTaskStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:35:14.878325] @sap/hdi-deploy, version 5.7.0 (mode default), server version unknown (0.0.0.0), cloud version , node version 24.15.0, HDI version -1, container API version -1 (STDOUT, APP/TASK/deploy)#
+#2026 08 09 17:35:22.124#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7652#
+[PollExecuteTaskStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:35:14.878418] Deployment started at 2026-08-09 17:35:14 (STDOUT, APP/TASK/deploy)#
+#2026 08 09 17:35:22.124#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7652#
+[PollExecuteTaskStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:35:14.889888] Using hdb@2.29.5 for connection (STDOUT, APP/TASK/deploy)#
+#2026 08 09 17:35:22.124#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7652#
+[PollExecuteTaskStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:35:14.889981] Detection of server version failed; root cause: HANA Database instance is stopped (STDOUT, APP/TASK/deploy)#
+#2026 08 09 17:35:22.124#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7652#
+[PollExecuteTaskStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:35:14.890115] Detection of cloud version failed; root cause: HANA Database instance is stopped (STDOUT, APP/TASK/deploy)#
+#2026 08 09 17:35:22.124#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7652#
+[PollExecuteTaskStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:35:14.890165] Detection of container API version failed; root cause: HANA Database instance is stopped (STDOUT, APP/TASK/deploy)#
+#2026 08 09 17:35:22.124#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7652#
+[PollExecuteTaskStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:35:14.890220] Detection of HDI version failed; root cause: HANA Database instance is stopped (STDOUT, APP/TASK/deploy)#
+#2026 08 09 17:35:22.124#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7652#
+[PollExecuteTaskStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:35:14.890722] Deployment ended at 2026-08-09 17:35:14 (STDOUT, APP/TASK/deploy)#
+#2026 08 09 17:35:22.124#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7652#
+[PollExecuteTaskStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:35:14.890967] Error: Option parameter is not supported by the server; based on detected server version unknown (STDERR, APP/TASK/deploy)#
+#2026 08 09 17:35:22.124#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7652#
+[PollExecuteTaskStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:35:14.891251] (4s 439ms) (STDOUT, APP/TASK/deploy)#
+#2026 08 09 17:35:22.124#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7652#
+[PollExecuteTaskStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:35:14.906258] npm notice (STDERR, APP/TASK/deploy)#
+#2026 08 09 17:35:22.124#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7652#
+[PollExecuteTaskStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:35:14.906286] npm notice New major version of npm available! 11.12.1 -> 12.0.2 (STDERR, APP/TASK/deploy)#
+#2026 08 09 17:35:22.124#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7652#
+[PollExecuteTaskStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:35:14.906292] npm notice Changelog: https://github.com/npm/cli/releases/tag/v12.0.2 (STDERR, APP/TASK/deploy)#
+#2026 08 09 17:35:22.124#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7652#
+[PollExecuteTaskStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:35:14.906295] npm notice To update run: npm install -g npm@12.0.2 (STDERR, APP/TASK/deploy)#
+#2026 08 09 17:35:22.124#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7652#
+[PollExecuteTaskStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:35:14.906298] npm notice (STDERR, APP/TASK/deploy)#
+#2026 08 09 17:35:22.124#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7652#
+[PollExecuteTaskStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:35:15.149351] Exit status 1 (STDOUT, APP/TASK/deploy)#
+#2026 08 09 17:35:22.124#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7652#
+[PollExecuteTaskStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:35:15.629337] Cell 684caff8-89cd-492b-be01-b3d0835f1763 stopping instance 65cd2b33-d93a-46f0-91ef-937c3b53210f (STDOUT, CELL)#
+#2026 08 09 17:35:22.124#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7652#
+[PollExecuteTaskStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:35:15.629367] Cell 684caff8-89cd-492b-be01-b3d0835f1763 destroying container for instance 65cd2b33-d93a-46f0-91ef-937c3b53210f (STDOUT, CELL)#
+#2026 08 09 17:35:22.124#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7652#
+[PollExecuteTaskStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:35:19.197335] Cell 684caff8-89cd-492b-be01-b3d0835f1763 successfully destroyed container for instance 65cd2b33-d93a-46f0-91ef-937c3b53210f (STDOUT, CELL)#
+#2026 08 09 17:35:32.206#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-3171#
+[PollExecuteTaskStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:35:14.878325] @sap/hdi-deploy, version 5.7.0 (mode default), server version unknown (0.0.0.0), cloud version , node version 24.15.0, HDI version -1, container API version -1 (STDOUT, APP/TASK/deploy)#
+#2026 08 09 17:35:32.206#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-3171#
+[PollExecuteTaskStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:35:14.878418] Deployment started at 2026-08-09 17:35:14 (STDOUT, APP/TASK/deploy)#
+#2026 08 09 17:35:32.206#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-3171#
+[PollExecuteTaskStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:35:14.889888] Using hdb@2.29.5 for connection (STDOUT, APP/TASK/deploy)#
+#2026 08 09 17:35:32.206#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-3171#
+[PollExecuteTaskStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:35:14.889981] Detection of server version failed; root cause: HANA Database instance is stopped (STDOUT, APP/TASK/deploy)#
+#2026 08 09 17:35:32.206#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-3171#
+[PollExecuteTaskStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:35:14.890115] Detection of cloud version failed; root cause: HANA Database instance is stopped (STDOUT, APP/TASK/deploy)#
+#2026 08 09 17:35:32.206#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-3171#
+[PollExecuteTaskStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:35:14.890165] Detection of container API version failed; root cause: HANA Database instance is stopped (STDOUT, APP/TASK/deploy)#
+#2026 08 09 17:35:32.206#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-3171#
+[PollExecuteTaskStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:35:14.890220] Detection of HDI version failed; root cause: HANA Database instance is stopped (STDOUT, APP/TASK/deploy)#
+#2026 08 09 17:35:32.206#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-3171#
+[PollExecuteTaskStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:35:14.890722] Deployment ended at 2026-08-09 17:35:14 (STDOUT, APP/TASK/deploy)#
+#2026 08 09 17:35:32.206#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-3171#
+[PollExecuteTaskStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:35:14.890967] Error: Option parameter is not supported by the server; based on detected server version unknown (STDERR, APP/TASK/deploy)#
+#2026 08 09 17:35:32.206#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-3171#
+[PollExecuteTaskStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:35:14.891251] (4s 439ms) (STDOUT, APP/TASK/deploy)#
+#2026 08 09 17:35:32.206#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-3171#
+[PollExecuteTaskStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:35:14.906258] npm notice (STDERR, APP/TASK/deploy)#
+#2026 08 09 17:35:32.206#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-3171#
+[PollExecuteTaskStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:35:14.906286] npm notice New major version of npm available! 11.12.1 -> 12.0.2 (STDERR, APP/TASK/deploy)#
+#2026 08 09 17:35:32.206#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-3171#
+[PollExecuteTaskStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:35:14.906292] npm notice Changelog: https://github.com/npm/cli/releases/tag/v12.0.2 (STDERR, APP/TASK/deploy)#
+#2026 08 09 17:35:32.206#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-3171#
+[PollExecuteTaskStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:35:14.906295] npm notice To update run: npm install -g npm@12.0.2 (STDERR, APP/TASK/deploy)#
+#2026 08 09 17:35:32.206#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-3171#
+[PollExecuteTaskStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:35:14.906298] npm notice (STDERR, APP/TASK/deploy)#
+#2026 08 09 17:35:32.206#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-3171#
+[PollExecuteTaskStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:35:15.149351] Exit status 1 (STDOUT, APP/TASK/deploy)#
+#2026 08 09 17:35:32.206#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-3171#
+[PollExecuteTaskStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:35:15.629337] Cell 684caff8-89cd-492b-be01-b3d0835f1763 stopping instance 65cd2b33-d93a-46f0-91ef-937c3b53210f (STDOUT, CELL)#
+#2026 08 09 17:35:32.206#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-3171#
+[PollExecuteTaskStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:35:15.629367] Cell 684caff8-89cd-492b-be01-b3d0835f1763 destroying container for instance 65cd2b33-d93a-46f0-91ef-937c3b53210f (STDOUT, CELL)#
+#2026 08 09 17:35:32.206#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-3171#
+[PollExecuteTaskStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:35:19.197335] Cell 684caff8-89cd-492b-be01-b3d0835f1763 successfully destroyed container for instance 65cd2b33-d93a-46f0-91ef-937c3b53210f (STDOUT, CELL)#
+#2026 08 09 17:35:32.206#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-3171#
+[PollExecuteTaskStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:35:25.446086] Cell 77283d80-dfa7-40ba-ba4e-265aef112085 creating container for instance f61b888d-23e6-46d5-ae92-dd8ad4c923a1 (STDOUT, CELL)#
+#2026 08 09 17:35:32.206#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-3171#
+[PollExecuteTaskStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:35:28.102555] Security group rules were updated (STDOUT, CELL)#
+#2026 08 09 17:35:32.206#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-3171#
+[PollExecuteTaskStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:35:28.206089] Cell 77283d80-dfa7-40ba-ba4e-265aef112085 successfully created container for instance f61b888d-23e6-46d5-ae92-dd8ad4c923a1 (STDOUT, CELL)#
+#2026 08 09 17:35:42.228#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7664#
+[PollExecuteTaskStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:35:32.402604] Invoking pre-start scripts. (STDOUT, APP/TASK/deploy)#
+#2026 08 09 17:35:42.228#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7664#
+[PollExecuteTaskStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:35:32.629663] Invoking start command. (STDOUT, APP/TASK/deploy)#
+#2026 08 09 17:35:42.228#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7664#
+[PollExecuteTaskStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:35:33.159891] > start (STDOUT, APP/TASK/deploy)#
+#2026 08 09 17:35:42.228#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7664#
+[PollExecuteTaskStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:35:33.159913] > node node_modules/@sap/hdi-deploy/deploy.js --use-hdb --parameter com.sap.hana.di.table/try_fast_table_migration=true (STDOUT, APP/TASK/deploy)#
+#2026 08 09 17:35:42.228#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7664#
+[PollExecuteTaskStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:35:33.328606] VCAP_SERVICES: (STDOUT, APP/TASK/deploy)#
+#2026 08 09 17:35:42.228#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7664#
+[PollExecuteTaskStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:35:33.329567] { (STDOUT, APP/TASK/deploy)#
+#2026 08 09 17:35:42.228#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7664#
+[PollExecuteTaskStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:35:33.329580] "hana": [ (STDOUT, APP/TASK/deploy)#
+#2026 08 09 17:35:42.228#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7664#
+[PollExecuteTaskStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:35:33.329582] { (STDOUT, APP/TASK/deploy)#
+#2026 08 09 17:35:42.228#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7664#
+[PollExecuteTaskStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:35:33.329586] "name": "Materialcreation-db", (STDOUT, APP/TASK/deploy)#
+#2026 08 09 17:35:42.228#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7664#
+[PollExecuteTaskStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:35:33.329588] "label": "hana", (STDOUT, APP/TASK/deploy)#
+#2026 08 09 17:35:42.228#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7664#
+[PollExecuteTaskStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:35:33.329595] "plan": "hdi-shared", (STDOUT, APP/TASK/deploy)#
+#2026 08 09 17:35:42.228#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7664#
+[PollExecuteTaskStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:35:33.329598] "credentials": { (STDOUT, APP/TASK/deploy)#
+#2026 08 09 17:35:42.228#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7664#
+[PollExecuteTaskStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:35:33.329601] "schema": "28E151813CC846189A640EC7D75B2833", (STDOUT, APP/TASK/deploy)#
+#2026 08 09 17:35:42.228#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7664#
+[PollExecuteTaskStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:35:33.329604] "database_id": "3e39b736-b06b-4373-aa83-36530c12e745", (STDOUT, APP/TASK/deploy)#
+#2026 08 09 17:35:42.228#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7664#
+[PollExecuteTaskStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:35:33.329608] "user": "28E151813CC846189A640EC7D75B2833_CHERR3589U2O4K1UNPP05PN8I_RT", (STDOUT, APP/TASK/deploy)#
+#2026 08 09 17:35:42.228#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7664#
+[PollExecuteTaskStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:35:33.329611] "hdi_user": "28E151813CC846189A640EC7D75B2833_CHERR3589U2O4K1UNPP05PN8I_DT" (STDOUT, APP/TASK/deploy)#
+#2026 08 09 17:35:42.228#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7664#
+[PollExecuteTaskStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:35:33.329613] }, (STDOUT, APP/TASK/deploy)#
+#2026 08 09 17:35:42.228#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7664#
+[PollExecuteTaskStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:35:33.329615] "tags": [ (STDOUT, APP/TASK/deploy)#
+#2026 08 09 17:35:42.228#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7664#
+[PollExecuteTaskStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:35:33.329617] "hana", (STDOUT, APP/TASK/deploy)#
+#2026 08 09 17:35:42.228#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7664#
+[PollExecuteTaskStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:35:33.329620] "database", (STDOUT, APP/TASK/deploy)#
+#2026 08 09 17:35:42.228#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7664#
+[PollExecuteTaskStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:35:33.329622] "relational" (STDOUT, APP/TASK/deploy)#
+#2026 08 09 17:35:42.228#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7664#
+[PollExecuteTaskStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:35:33.329623] ] (STDOUT, APP/TASK/deploy)#
+#2026 08 09 17:35:42.228#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7664#
+[PollExecuteTaskStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:35:33.329625] } (STDOUT, APP/TASK/deploy)#
+#2026 08 09 17:35:42.228#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7664#
+[PollExecuteTaskStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:35:33.329629] ] (STDOUT, APP/TASK/deploy)#
+#2026 08 09 17:35:42.228#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7664#
+[PollExecuteTaskStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:35:33.329633] } (STDOUT, APP/TASK/deploy)#
+#2026 08 09 17:35:42.228#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7664#
+[PollExecuteTaskStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:35:37.669182] @sap/hdi-deploy, version 5.7.0 (mode default), server version unknown (0.0.0.0), cloud version , node version 24.15.0, HDI version -1, container API version -1 (STDOUT, APP/TASK/deploy)#
+#2026 08 09 17:35:42.228#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7664#
+[PollExecuteTaskStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:35:37.669223] Deployment started at 2026-08-09 17:35:37 (STDOUT, APP/TASK/deploy)#
+#2026 08 09 17:35:42.228#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7664#
+[PollExecuteTaskStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:35:37.669789] Using hdb@2.29.5 for connection (STDOUT, APP/TASK/deploy)#
+#2026 08 09 17:35:42.228#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7664#
+[PollExecuteTaskStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:35:37.669878] Detection of server version failed; root cause: HANA Database instance is stopped (STDOUT, APP/TASK/deploy)#
+#2026 08 09 17:35:42.228#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7664#
+[PollExecuteTaskStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:35:37.670205] Detection of cloud version failed; root cause: HANA Database instance is stopped (STDOUT, APP/TASK/deploy)#
+#2026 08 09 17:35:42.228#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7664#
+[PollExecuteTaskStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:35:37.670238] Detection of container API version failed; root cause: HANA Database instance is stopped (STDOUT, APP/TASK/deploy)#
+#2026 08 09 17:35:42.228#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7664#
+[PollExecuteTaskStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:35:37.670390] Detection of HDI version failed; root cause: HANA Database instance is stopped (STDOUT, APP/TASK/deploy)#
+#2026 08 09 17:35:42.228#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7664#
+[PollExecuteTaskStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:35:37.670985] Deployment ended at 2026-08-09 17:35:37 (STDOUT, APP/TASK/deploy)#
+#2026 08 09 17:35:42.228#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7664#
+[PollExecuteTaskStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:35:37.671279] Error: Option parameter is not supported by the server; based on detected server version unknown (STDERR, APP/TASK/deploy)#
+#2026 08 09 17:35:42.228#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7664#
+[PollExecuteTaskStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:35:37.671587] (4s 462ms) (STDOUT, APP/TASK/deploy)#
+#2026 08 09 17:35:42.228#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7664#
+[PollExecuteTaskStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:35:37.703804] npm notice (STDERR, APP/TASK/deploy)#
+#2026 08 09 17:35:42.228#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7664#
+[PollExecuteTaskStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:35:37.703830] npm notice New major version of npm available! 11.12.1 -> 12.0.2 (STDERR, APP/TASK/deploy)#
+#2026 08 09 17:35:42.228#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7664#
+[PollExecuteTaskStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:35:37.703834] npm notice Changelog: https://github.com/npm/cli/releases/tag/v12.0.2 (STDERR, APP/TASK/deploy)#
+#2026 08 09 17:35:42.228#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7664#
+[PollExecuteTaskStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:35:37.703836] npm notice To update run: npm install -g npm@12.0.2 (STDERR, APP/TASK/deploy)#
+#2026 08 09 17:35:42.228#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7664#
+[PollExecuteTaskStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:35:37.703839] npm notice (STDERR, APP/TASK/deploy)#
+#2026 08 09 17:35:42.228#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7664#
+[PollExecuteTaskStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:35:37.804113] Exit status 1 (STDOUT, APP/TASK/deploy)#
+#2026 08 09 17:35:42.228#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7664#
+[PollExecuteTaskStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:35:38.167505] Cell 77283d80-dfa7-40ba-ba4e-265aef112085 stopping instance f61b888d-23e6-46d5-ae92-dd8ad4c923a1 (STDOUT, CELL)#
+#2026 08 09 17:35:42.228#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7664#
+[PollExecuteTaskStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:35:38.167547] Cell 77283d80-dfa7-40ba-ba4e-265aef112085 destroying container for instance f61b888d-23e6-46d5-ae92-dd8ad4c923a1 (STDOUT, CELL)#
+#2026 08 09 17:35:42.228#Z#DEBUG#60b8dda0-9418-11f1-a549-eeee0a9e47a3.Materialcreation-db-deployer#flowable-async-job-executor-thread-7664#
+[PollExecuteTaskStatusExecution] 2290d370-ad79-4930-a70e-0c158a43e92e [2026-08-09T17:35:40.917874] Cell 77283d80-dfa7-40ba-ba4e-265aef112085 successfully destroyed container for instance f61b888d-23e6-46d5-ae92-dd8ad4c923a1 (STDOUT, CELL)#

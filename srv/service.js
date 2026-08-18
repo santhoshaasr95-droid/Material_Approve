@@ -6,6 +6,7 @@ const client = new OpenAI({
     apiKey: process.env.GROQ_API_KEY,
     baseURL: "https://api.groq.com/openai/v1"
 });
+const crypto = require("crypto");
 // Store conversation state
 const sessions = {};
 
@@ -73,6 +74,12 @@ module.exports = cds.service.impl(async function () {
         // Handle Confirmation
         //----------------------------------------------------
         if (session.confirmCancel) {
+            const stepLabels = {
+                material: "Material Number",
+                materialType: "Material Type",
+                description: "Description",
+                plant: "Plant"
+            };
             if (lowerPrompt === "yes") {
                 prompt = session.pendingCommand;
                 lowerPrompt = prompt.toLowerCase().trim();
@@ -84,8 +91,7 @@ module.exports = cds.service.impl(async function () {
             else if (lowerPrompt === "no") {
                 session.confirmCancel = false;
                 session.pendingCommand = "";
-                return `Material creation resumed.
-                Please enter the ${session.step}.`;
+                return `Material creation resumed.\nPlease enter the ${stepLabels[session.step] || session.step}.`;
             }
             else {
                 return 'Please reply with Yes or No.';
@@ -151,26 +157,33 @@ module.exports = cds.service.impl(async function () {
             if (session.step === "plant") {
                 session.data.plant = prompt;
 
-                // Generate the ID ourselves so we can use it in the email's
-                // Approve/Reject links before the row is committed.
-                const requestID = cds.utils.uuid();
-
+                // crypto.randomUUID() is built into Node 14.17+, no cds.utils dependency
+                const requestID = crypto.randomUUID();
+                const approvalToken = crypto.randomBytes(24).toString("hex");
                 await INSERT.into(MaterialRequests).entries({
                     ID: requestID,
                     material: session.data.material,
                     materialType: session.data.materialType,
                     description: session.data.description,
                     deliveringPlant: session.data.plant,
+                    requestedBy: userId,
+                    requestedOn: new Date(),
                     status: "Pending",
-                    approverEmail: "Santhosha.atla@desidea.com"
+                    // approverEmail: "Santhosha.atla@desidea.com",
+                    approverEmail: "Santhoshaasr95@gmail.com",
+                    approvalToken
                 });
 
-                const approveLink = `${APP_URL}/materialApprove?ID=${requestID}&action=approve`;
-                const rejectLink = `${APP_URL}/materialApprove?ID=${requestID}&action=reject`;
+                const approveLink =
+                 `${APP_URL}/materialApprove?ID=${requestID}&action=approve&token=${encodeURIComponent(approvalToken)}`;
+
+                const rejectLink =
+                 `${APP_URL}/materialApprove?ID=${requestID}&action=reject&token=${encodeURIComponent(approvalToken)}`;
 
                 await transporter.sendMail({
                     from: "santhoshaasr95@gmail.com",
-                    to: "Santhosha.atla@desidea.com",
+                    // to: "Santhosha.atla@desidea.com",
+                    to: "santhoshaasr95@gmail.com",
                     subject: "Material Approval",
                     html: `
 <h2 style="font-family:Arial;color:#1F4E79;">Material Approval</h2>
@@ -409,7 +422,7 @@ User: "extend material 100-100 to plant 1030"
             if (!row) {
                 return "Material not found.";
             }
-            if (row.deleteindicator === "X" || row.deleteindicator === "true" ) {
+            if (row.deleteindicator === "X" || row.deleteindicator === "true") {
                 return `Material ${material} has the deletion indicator set. You cannot modify this material.`;
             }
             let field = ai.field.trim().toLowerCase();
