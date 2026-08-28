@@ -12,6 +12,6 @@ service materialcreationSrv {
     ) returns String;
     action approveMaterial(ID : UUID) returns String;
 
-    action rejectMaterial(ID : UUID) returns String;
+    action rejectMaterial(ID : UUID, reason: String) returns String;
   
  }

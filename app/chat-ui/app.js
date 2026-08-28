@@ -34,4 +34,3 @@ function addMessage(type, text) {
     document.getElementById("chatBox").scrollHeight;
 }
 
-

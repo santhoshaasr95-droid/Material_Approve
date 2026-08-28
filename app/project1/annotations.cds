@@ -13,10 +13,10 @@ annotate service.Materials with @(
             Value : materialType,
             @UI.Importance : #High,
         },
-        {
-            $Type : 'UI.DataField',
-            Value : oldMaterial,
-        },
+        // {
+        //     $Type : 'UI.DataField',
+        //     Value : oldMaterial,
+        // },
         {
             $Type : 'UI.DataField',
             Value : description,
@@ -33,6 +33,7 @@ annotate service.Materials with @(
         {
             $Type : 'UI.DataField',
             Value : division,
+            // @UI.Importance : #High,
         },
         {
             $Type : 'UI.DataField',
@@ -168,7 +169,16 @@ annotate service.Materials with @(
             Value : deleteindicator,
             @UI.Importance : #High,
         },
+    ],
+    UI.PresentationVariant: {
+    Visualizations: ['@UI.LineItem'],
+    SortOrder: [
+        {
+            Property: material,
+            Descending: false
+        }
     ]
+}
 );
 
 annotate service.Materials with {
@@ -177,4 +187,6 @@ annotate service.Materials with {
         Common.ExternalID : material,
     )
 };
+
+
 

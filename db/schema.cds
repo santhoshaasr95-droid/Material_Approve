@@ -52,9 +52,11 @@ entity MaterialRequests {
     description      : String(100);
     deliveringPlant  : String(4);
     requestedBy      : String(100);
+    requesterEmail   : String(100);
     requestedOn      : DateTime;
     status           : String(20);   // Pending, Approved, Rejected
     approverEmail    : String(100);
-    approvalToken      : String(64);
+    approvalToken    : String(64);
+    rejectReason     : String(500);
 }
 
